@@ -1,0 +1,20 @@
+{
+ "root": true,
+ "description": "Free OCR A-level Classical Civilisation, Latin and Classical Greek past-paper questions by topic and set text, with mark schemes, examiner comments and online tutors.",
+ "lead": "Tell us the subject, the year group and the target grade and we will arrange a trial lesson.",
+ "leadHead": "Work with an A-level Classics, Latin or Greek tutor",
+ "subjects": [
+  {
+   "slug": "classical-civilisation",
+   "short": "Class Civ"
+  },
+  {
+   "slug": "latin",
+   "short": "Latin"
+  },
+  {
+   "slug": "greek",
+   "short": "Greek"
+  }
+ ]
+}

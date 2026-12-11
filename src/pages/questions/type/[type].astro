@@ -1,0 +1,34 @@
+---
+import Base from '../../../layouts/Base.astro';
+import QuestionCard from '../../../components/QuestionCard.astro';
+import { S, allQuestions, SINCE, TYPES, seriesOrder } from '../../../lib/data';
+export function getStaticPaths() {
+  return TYPES.map((t) => ({ params: { type: t.slug }, props: { t } }));
+}
+const { t } = Astro.props;
+const all = allQuestions.filter((q) => q.format === t.title).sort((a, b) => seriesOrder(b.series) - seriesOrder(a.series) || a.level.localeCompare(b.level) || a.comp.localeCompare(b.comp) || a.number - b.number);
+const years = [...new Set(all.map((q) => q.year))].sort((a, b) => b - a);
+const intro = (S.typeIntros || {})[t.title] || '';
+---
+<Base title={`${t.title}: ${S.full} past-paper questions`} description={`${all.length} ${t.title.toLowerCase()} questions from OCR AS and A-level ${S.subject} papers since ${SINCE}, with mark schemes and examiner comments.`} context={`type:${t.slug}`}>
+  <h1>{t.title}</h1>
+  <p>{intro} {all.length} questions since {SINCE}, newest first.</p>
+  <p class="muted">Other types: {TYPES.filter((x) => x.slug !== t.slug).map((x, i) => <>{i ? ' · ' : ''}<a href={`/questions/type/${x.slug}/`}>{x.title}</a></>)}</p>
+  <div class="filterbar"><div class="chips" role="group" aria-label="Filter">
+    <button class="chip" type="button" aria-pressed="true" data-filter="">All</button>
+    <button class="chip" type="button" aria-pressed="false" data-filter="level:AS">AS</button>
+    <button class="chip" type="button" aria-pressed="false" data-filter="level:A level">A level</button>
+    {years.map((y) => <button class="chip" type="button" aria-pressed="false" data-filter={`year:${y}`}>{y}</button>)}
+  </div><div class="count" id="count"></div></div>
+  {all.map((q) => <QuestionCard q={q} showTopics={true} />)}
+  <script>
+    const chips = document.querySelectorAll('.chip[data-filter]');
+    const cards = document.querySelectorAll('.qcard');
+    chips.forEach((c) => c.addEventListener('click', () => {
+      chips.forEach((x) => x.setAttribute('aria-pressed', 'false')); c.setAttribute('aria-pressed', 'true');
+      const f = c.getAttribute('data-filter') || ''; const i = f.indexOf(':'); const key = f.slice(0, i), val = f.slice(i + 1);
+      cards.forEach((card) => { card.hidden = !!f && card.getAttribute('data-' + key) !== val; });
+      document.getElementById('count').textContent = `Showing ${[...cards].filter((c) => !c.hidden).length} of ${cards.length}`;
+    }));
+  </script>
+</Base>

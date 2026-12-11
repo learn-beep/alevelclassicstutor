@@ -1,0 +1,2025 @@
+[
+{
+"slug": "unseen-prose-translation",
+"name": "Unseen prose translation",
+"group": "Language",
+"kind": "topic",
+"code": "1.1.1",
+"statements": [
+"1.1.1"
+],
+"statementText": {
+"1.1.1": "Unseen prose translation: translate a passage of unseen narrative prose into English (A level H443/01: Livy; AS H043/01: confected or adapted prose)"
+},
+"points": {
+"1.1.1": [
+{
+"k": "a",
+"t": "translate a passage of unseen narrative prose into English (A level H443/01: Livy; AS H043/01: confected or adapted prose)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 15,
+"marks": 785,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/01"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Unseen translation": 15
+}
+},
+{
+"slug": "unseen-verse-translation",
+"name": "Unseen verse translation",
+"group": "Language",
+"kind": "topic",
+"code": "1.1.2",
+"statements": [
+"1.1.2"
+],
+"statementText": {
+"1.1.2": "Unseen verse translation: translate a passage of unseen verse into English (H443/01: Ovid)"
+},
+"points": {
+"1.1.2": [
+{
+"k": "a",
+"t": "translate a passage of unseen verse into English (H443/01: Ovid)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 360,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H443/01"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Unseen translation": 8
+}
+},
+{
+"slug": "scansion-of-unseen-verse",
+"name": "Scansion of unseen verse",
+"group": "Language",
+"kind": "topic",
+"code": "1.1.3",
+"statements": [
+"1.1.3"
+],
+"statementText": {
+"1.1.3": "Scansion of unseen verse: scan two lines of unseen verse"
+},
+"points": {
+"1.1.3": [
+{
+"k": "a",
+"t": "scan two lines of unseen verse",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 40,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H443/01"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Scansion": 8
+}
+},
+{
+"slug": "comprehension-of-an-unseen-passage",
+"name": "Comprehension of an unseen passage",
+"group": "Language",
+"kind": "topic",
+"code": "1.1.4",
+"statements": [
+"1.1.4"
+],
+"statementText": {
+"1.1.4": "Comprehension of an unseen passage: understanding of individual words, phrases or sentences of an unseen prose passage, answered in English; translation into English of part of the comprehension passage"
+},
+"points": {
+"1.1.4": [
+{
+"k": "a",
+"t": "understanding of individual words, phrases or sentences of an unseen prose passage, answered in English",
+"i": []
+},
+{
+"k": "b",
+"t": "translation into English of part of the comprehension passage",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 119,
+"marks": 455,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 111,
+"Translation from the comprehension passage": 8
+}
+},
+{
+"slug": "prose-composition",
+"name": "Prose composition",
+"group": "Language",
+"kind": "topic",
+"code": "2.1.1",
+"statements": [
+"2.1.1"
+],
+"statementText": {
+"2.1.1": "Prose composition: translate unseen material (a passage of at least 100 words) from English into Latin"
+},
+"points": {
+"2.1.1": [
+{
+"k": "a",
+"t": "translate unseen material (a passage of at least 100 words) from English into Latin",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 400,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H443/02"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Prose composition": 8
+}
+},
+{
+"slug": "english-into-latin-sentences",
+"name": "English into Latin sentences",
+"group": "Language",
+"kind": "topic",
+"code": "2.1.2",
+"statements": [
+"2.1.2"
+],
+"statementText": {
+"2.1.2": "English into Latin sentences (AS only): translate five sentences from English into Latin using the restricted accidence and syntax of Appendix 5e (AS H043/01)"
+},
+"points": {
+"2.1.2": [
+{
+"k": "a",
+"t": "translate five sentences from English into Latin using the restricted accidence and syntax of Appendix 5e (AS H043/01)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": true,
+"parts": 35,
+"marks": 175,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/01"
+],
+"levels": [
+"AS"
+],
+"types": {
+"English into Latin sentence": 35
+}
+},
+{
+"slug": "accidence",
+"name": "Accidence: forms of nouns, adjectives, pronouns and verbs",
+"group": "Grammar",
+"kind": "grammar",
+"code": "3.1.1",
+"statements": [
+"3.1.1"
+],
+"statementText": {
+"3.1.1": "Accidence: nouns of all standard types, together with bos, domus, Iuppiter and vis; adjectives of all standard types, from all three declensions, including dives, pauper and vetus; adverbs; comparison of adjectives and adverbs; pronouns and pronominal adjectives and related forms; verbs of all standard types from all conjugations in all moods, voices and tenses; deponent, semi-deponent, defective, irregular and impersonal verbs, including the impersonal passive of intransitive verbs; compound verbs of regular formation using the common prefixes, with associated consonant and vowel changes; cardinal numbers 1–1000 and ordinal numbers 1st–10th; uses of prepositions"
+},
+"points": {
+"3.1.1": [
+{
+"k": "a",
+"t": "nouns of all standard types, together with bos, domus, Iuppiter and vis",
+"i": []
+},
+{
+"k": "b",
+"t": "adjectives of all standard types, from all three declensions, including dives, pauper and vetus",
+"i": []
+},
+{
+"k": "c",
+"t": "adverbs",
+"i": []
+},
+{
+"k": "d",
+"t": "comparison of adjectives and adverbs",
+"i": []
+},
+{
+"k": "e",
+"t": "pronouns and pronominal adjectives and related forms",
+"i": []
+},
+{
+"k": "f",
+"t": "verbs of all standard types from all conjugations in all moods, voices and tenses",
+"i": []
+},
+{
+"k": "g",
+"t": "deponent, semi-deponent, defective, irregular and impersonal verbs, including the impersonal passive of intransitive verbs",
+"i": []
+},
+{
+"k": "h",
+"t": "compound verbs of regular formation using the common prefixes, with associated consonant and vowel changes",
+"i": []
+},
+{
+"k": "i",
+"t": "cardinal numbers 1–1000 and ordinal numbers 1st–10th",
+"i": []
+},
+{
+"k": "j",
+"t": "uses of prepositions",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 77,
+"marks": 194,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/02",
+"H443/03",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 12,
+"English into Latin sentence": 11,
+"Grammar question": 40,
+"Set-text translation": 14
+}
+},
+{
+"slug": "standard-patterns-of-case-usage",
+"name": "Standard patterns of case usage",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1a",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative, historic); uses of the participle (including ablative absolute); uses of the subjunctive (e.g. potential, generic; as main verb, e.g. wishes); comparison (including the ablative of comparison); uses of the gerund and gerundive (including the gerundive of obligation); constructions using quominus and quin (A level only); use of dum (and dummodo) to mean ‘provided that’"
+},
+"points": {
+"4.1.1": [
+{
+"k": "a",
+"t": "standard patterns of case usage",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 42,
+"marks": 128,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/02",
+"H443/03",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 3,
+"English into Latin sentence": 4,
+"Grammar question": 26,
+"Set-text translation": 9
+}
+},
+{
+"slug": "direct-statement-question-and-command",
+"name": "Direct statement, question and command",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1c",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative, historic); uses of the participle (including ablative absolute); uses of the subjunctive (e.g. potential, generic; as main verb, e.g. wishes); comparison (including the ablative of comparison); uses of the gerund and gerundive (including the gerundive of obligation); constructions using quominus and quin (A level only); use of dum (and dummodo) to mean ‘provided that’"
+},
+"points": {
+"4.1.1": [
+{
+"k": "c",
+"t": "direct statement, question (including deliberative) and command",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 5,
+"marks": 21,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H043/02",
+"H443/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Latin sentence": 2,
+"Set-text translation": 2,
+"Grammar question": 1
+}
+},
+{
+"slug": "prohibitions-exhortations-and-wishes",
+"name": "Prohibitions, exhortations and wishes",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1d",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative, historic); uses of the participle (including ablative absolute); uses of the subjunctive (e.g. potential, generic; as main verb, e.g. wishes); comparison (including the ablative of comparison); uses of the gerund and gerundive (including the gerundive of obligation); constructions using quominus and quin (A level only); use of dum (and dummodo) to mean ‘provided that’"
+},
+"points": {
+"4.1.1": [
+{
+"k": "d",
+"t": "prohibitions, exhortations and wishes",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 3,
+"marks": 15,
+"series": [
+"October 2020",
+"June 2022",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Latin sentence": 2,
+"Set-text translation": 1
+}
+},
+{
+"slug": "participles-and-the-ablative-absolute",
+"name": "Participles and the ablative absolute",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1f",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative, historic); uses of the participle (including ablative absolute); uses of the subjunctive (e.g. potential, generic; as main verb, e.g. wishes); comparison (including the ablative of comparison); uses of the gerund and gerundive (including the gerundive of obligation); constructions using quominus and quin (A level only); use of dum (and dummodo) to mean ‘provided that’"
+},
+"points": {
+"4.1.1": [
+{
+"k": "f",
+"t": "uses of the participle (including ablative absolute)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 28,
+"marks": 84,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H043/02",
+"H443/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Latin sentence": 4,
+"Comprehension": 9,
+"Set-text translation": 5,
+"Grammar question": 10
+}
+},
+{
+"slug": "uses-of-the-subjunctive",
+"name": "Uses of the subjunctive",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1g",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative, historic); uses of the participle (including ablative absolute); uses of the subjunctive (e.g. potential, generic; as main verb, e.g. wishes); comparison (including the ablative of comparison); uses of the gerund and gerundive (including the gerundive of obligation); constructions using quominus and quin (A level only); use of dum (and dummodo) to mean ‘provided that’"
+},
+"points": {
+"4.1.1": [
+{
+"k": "g",
+"t": "uses of the subjunctive (e.g. potential, generic; as main verb, e.g. wishes)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 16,
+"marks": 28,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Latin sentence": 1,
+"Comprehension": 7,
+"Grammar question": 7,
+"Set-text translation": 1
+}
+},
+{
+"slug": "comparison",
+"name": "Comparison",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1h",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative, historic); uses of the participle (including ablative absolute); uses of the subjunctive (e.g. potential, generic; as main verb, e.g. wishes); comparison (including the ablative of comparison); uses of the gerund and gerundive (including the gerundive of obligation); constructions using quominus and quin (A level only); use of dum (and dummodo) to mean ‘provided that’"
+},
+"points": {
+"4.1.1": [
+{
+"k": "h",
+"t": "comparison (including the ablative of comparison)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 6,
+"marks": 17,
+"series": [
+"October 2020",
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H043/01",
+"H043/02",
+"H443/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 3,
+"English into Latin sentence": 1,
+"Set-text translation": 1,
+"Grammar question": 1
+}
+},
+{
+"slug": "uses-of-the-gerund-and-gerundive",
+"name": "Uses of the gerund and gerundive",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1i",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative, historic); uses of the participle (including ablative absolute); uses of the subjunctive (e.g. potential, generic; as main verb, e.g. wishes); comparison (including the ablative of comparison); uses of the gerund and gerundive (including the gerundive of obligation); constructions using quominus and quin (A level only); use of dum (and dummodo) to mean ‘provided that’"
+},
+"points": {
+"4.1.1": [
+{
+"k": "i",
+"t": "uses of the gerund and gerundive (including the gerundive of obligation)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 17,
+"marks": 55,
+"series": [
+"June 2018",
+"June 2019",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H043/02",
+"H443/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 6,
+"English into Latin sentence": 3,
+"Set-text translation": 4,
+"Grammar question": 4
+}
+},
+{
+"slug": "indirect-statement-question-and-command",
+"name": "Indirect statement, question and command",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1a",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended oratio obliqua), question, command and prohibition; description (relative clauses, including common uses with the subjunctive); purpose (including uses of the gerund and gerundive); result (including the use of the comparative with quam ut); conditional; causal; temporal; subordinate clauses within indirect speech; fearing, prevention and precaution (AS: fearing only); concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "a",
+"t": "indirect statement (including extended oratio obliqua), question, command and prohibition",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 35,
+"marks": 116,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 18,
+"English into Latin sentence": 11,
+"Grammar question": 4,
+"Set-text translation": 2
+}
+},
+{
+"slug": "relative-clauses",
+"name": "Relative clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1b",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended oratio obliqua), question, command and prohibition; description (relative clauses, including common uses with the subjunctive); purpose (including uses of the gerund and gerundive); result (including the use of the comparative with quam ut); conditional; causal; temporal; subordinate clauses within indirect speech; fearing, prevention and precaution (AS: fearing only); concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "b",
+"t": "description (relative clauses, including common uses with the subjunctive)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 9,
+"marks": 32,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"June 2023",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 4,
+"English into Latin sentence": 2,
+"Grammar question": 1,
+"Set-text translation": 2
+}
+},
+{
+"slug": "purpose-clauses",
+"name": "Purpose clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1c",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended oratio obliqua), question, command and prohibition; description (relative clauses, including common uses with the subjunctive); purpose (including uses of the gerund and gerundive); result (including the use of the comparative with quam ut); conditional; causal; temporal; subordinate clauses within indirect speech; fearing, prevention and precaution (AS: fearing only); concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "c",
+"t": "purpose (including uses of the gerund and gerundive)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 11,
+"marks": 39,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"June 2022",
+"June 2023",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/02",
+"H443/03",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Latin sentence": 3,
+"Comprehension": 2,
+"Grammar question": 3,
+"Set-text translation": 3
+}
+},
+{
+"slug": "result-clauses",
+"name": "Result clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1d",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended oratio obliqua), question, command and prohibition; description (relative clauses, including common uses with the subjunctive); purpose (including uses of the gerund and gerundive); result (including the use of the comparative with quam ut); conditional; causal; temporal; subordinate clauses within indirect speech; fearing, prevention and precaution (AS: fearing only); concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "d",
+"t": "result (including the use of the comparative with quam ut)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 7,
+"marks": 23,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H043/01",
+"H443/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Latin sentence": 3,
+"Grammar question": 2,
+"Comprehension": 1,
+"Set-text translation": 1
+}
+},
+{
+"slug": "conditional-clauses",
+"name": "Conditional clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1e",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended oratio obliqua), question, command and prohibition; description (relative clauses, including common uses with the subjunctive); purpose (including uses of the gerund and gerundive); result (including the use of the comparative with quam ut); conditional; causal; temporal; subordinate clauses within indirect speech; fearing, prevention and precaution (AS: fearing only); concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "e",
+"t": "conditional",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 10,
+"marks": 33,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"June 2022",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Latin sentence": 4,
+"Comprehension": 3,
+"Grammar question": 2,
+"Set-text translation": 1
+}
+},
+{
+"slug": "causal-clauses",
+"name": "Causal clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1f",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended oratio obliqua), question, command and prohibition; description (relative clauses, including common uses with the subjunctive); purpose (including uses of the gerund and gerundive); result (including the use of the comparative with quam ut); conditional; causal; temporal; subordinate clauses within indirect speech; fearing, prevention and precaution (AS: fearing only); concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "f",
+"t": "causal",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 33,
+"series": [
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/02",
+"H443/03",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 3,
+"English into Latin sentence": 2,
+"Grammar question": 1,
+"Set-text translation": 2
+}
+},
+{
+"slug": "temporal-clauses",
+"name": "Temporal clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1g",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended oratio obliqua), question, command and prohibition; description (relative clauses, including common uses with the subjunctive); purpose (including uses of the gerund and gerundive); result (including the use of the comparative with quam ut); conditional; causal; temporal; subordinate clauses within indirect speech; fearing, prevention and precaution (AS: fearing only); concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "g",
+"t": "temporal",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 9,
+"marks": 41,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H043/01",
+"H443/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Latin sentence": 4,
+"Comprehension": 3,
+"Set-text translation": 2
+}
+},
+{
+"slug": "fearing-prevention-and-precaution-clauses",
+"name": "Fearing, prevention and precaution clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1i",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended oratio obliqua), question, command and prohibition; description (relative clauses, including common uses with the subjunctive); purpose (including uses of the gerund and gerundive); result (including the use of the comparative with quam ut); conditional; causal; temporal; subordinate clauses within indirect speech; fearing, prevention and precaution (AS: fearing only); concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "i",
+"t": "fearing, prevention and precaution (AS: fearing only)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 5,
+"marks": 17,
+"series": [
+"October 2020",
+"June 2022",
+"June 2025"
+],
+"comps": [
+"H043/01",
+"H443/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 1,
+"English into Latin sentence": 3,
+"Grammar question": 1
+}
+},
+{
+"slug": "apuleius-metamorphoses",
+"name": "Apuleius Metamorphoses",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 19,
+"marks": 143,
+"series": [
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H443/03"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 10,
+"Set-text translation": 3,
+"Literary analysis (15 marks)": 3,
+"Essay": 3
+}
+},
+{
+"slug": "catullus",
+"name": "Catullus",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 42,
+"marks": 230,
+"series": [
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H043/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 24,
+"Literary analysis (8 marks)": 2,
+"Set-text translation": 6,
+"Literary analysis (6 marks)": 2,
+"Essay": 4,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "cicero-philippic-ii",
+"name": "Cicero Philippic II",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 55,
+"marks": 305,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H043/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 32,
+"Set-text translation": 8,
+"Literary analysis (6 marks)": 2,
+"Literary analysis (8 marks)": 2,
+"Essay": 5,
+"Literary analysis (15 marks)": 6
+}
+},
+{
+"slug": "cicero-pro-caelio",
+"name": "Cicero Pro Caelio",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 28,
+"marks": 155,
+"series": [
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 15,
+"Literary analysis (8 marks)": 2,
+"Literary analysis (6 marks)": 2,
+"Set-text translation": 4,
+"Essay": 3,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "cicero-pro-cluentio",
+"name": "Cicero Pro Cluentio",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 41,
+"marks": 230,
+"series": [
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H043/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 23,
+"Literary analysis (6 marks)": 2,
+"Literary analysis (8 marks)": 2,
+"Set-text translation": 6,
+"Essay": 4,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "cicero-pro-milone",
+"name": "Cicero Pro Milone",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 32,
+"marks": 190,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H043/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 18,
+"Literary analysis (8 marks)": 1,
+"Set-text translation": 5,
+"Literary analysis (6 marks)": 1,
+"Essay": 3,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "horace-odes-iii",
+"name": "Horace Odes III",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 19,
+"marks": 141,
+"series": [
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H443/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Set-text translation": 3,
+"Short answer": 10,
+"Literary analysis (15 marks)": 3,
+"Essay": 3
+}
+},
+{
+"slug": "horace-satires",
+"name": "Horace Satires",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 35,
+"marks": 164,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H043/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 21,
+"Literary analysis (8 marks)": 4,
+"Set-text translation": 5,
+"Essay": 2,
+"Literary analysis (15 marks)": 3
+}
+},
+{
+"slug": "juvenal-satire-14",
+"name": "Juvenal Satire 14",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 7,
+"marks": 48,
+"series": [
+"June 2025"
+],
+"comps": [
+"H443/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Set-text translation": 1,
+"Short answer": 4,
+"Literary analysis (15 marks)": 1,
+"Essay": 1
+}
+},
+{
+"slug": "juvenal-satire-6",
+"name": "Juvenal Satire 6",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 21,
+"marks": 107,
+"series": [
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Set-text translation": 3,
+"Short answer": 11,
+"Literary analysis (8 marks)": 4,
+"Essay": 2,
+"Literary analysis (15 marks)": 1
+}
+},
+{
+"slug": "livy-history-of-rome-i",
+"name": "Livy History of Rome I",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 12,
+"marks": 96,
+"series": [
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H443/03"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 6,
+"Set-text translation": 2,
+"Literary analysis (15 marks)": 2,
+"Essay": 2
+}
+},
+{
+"slug": "ovid-amores",
+"name": "Ovid Amores",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 37,
+"marks": 254,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H043/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 20,
+"Literary analysis (8 marks)": 1,
+"Essay": 6,
+"Literary analysis (15 marks)": 4,
+"Set-text translation": 6
+}
+},
+{
+"slug": "ovid-fasti-ii",
+"name": "Ovid Fasti II",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 7,
+"marks": 48,
+"series": [
+"June 2025"
+],
+"comps": [
+"H443/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Set-text translation": 1,
+"Short answer": 4,
+"Literary analysis (15 marks)": 1,
+"Essay": 1
+}
+},
+{
+"slug": "ovid-heroides",
+"name": "Ovid Heroides",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 25,
+"marks": 190,
+"series": [
+"June 2018",
+"June 2019",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H443/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 13,
+"Literary analysis (15 marks)": 4,
+"Set-text translation": 4,
+"Essay": 4
+}
+},
+{
+"slug": "pliny-letters",
+"name": "Pliny Letters",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 6,
+"marks": 48,
+"series": [
+"June 2025"
+],
+"comps": [
+"H443/03"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Set-text translation": 1,
+"Short answer": 3,
+"Literary analysis (15 marks)": 1,
+"Essay": 1
+}
+},
+{
+"slug": "propertius",
+"name": "Propertius",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 12,
+"marks": 93,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H043/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 5,
+"Set-text translation": 2,
+"Literary analysis (8 marks)": 1,
+"Essay": 3,
+"Literary analysis (15 marks)": 1
+}
+},
+{
+"slug": "seneca-letters",
+"name": "Seneca Letters",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 12,
+"marks": 96,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H443/03"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 6,
+"Set-text translation": 2,
+"Literary analysis (15 marks)": 2,
+"Essay": 2
+}
+},
+{
+"slug": "tacitus-annals-i",
+"name": "Tacitus Annals I",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 32,
+"marks": 190,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H043/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 18,
+"Set-text translation": 5,
+"Literary analysis (8 marks)": 1,
+"Literary analysis (6 marks)": 1,
+"Essay": 3,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "tacitus-annals-iv",
+"name": "Tacitus Annals IV",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 39,
+"marks": 230,
+"series": [
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H043/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 21,
+"Literary analysis (6 marks)": 2,
+"Set-text translation": 6,
+"Literary analysis (8 marks)": 2,
+"Essay": 4,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "tacitus-annals-xii",
+"name": "Tacitus Annals XII",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 22,
+"marks": 107,
+"series": [
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 12,
+"Literary analysis (6 marks)": 2,
+"Literary analysis (8 marks)": 2,
+"Set-text translation": 3,
+"Essay": 2,
+"Literary analysis (15 marks)": 1
+}
+},
+{
+"slug": "tacitus-annals-xiv",
+"name": "Tacitus Annals XIV",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 6,
+"marks": 48,
+"series": [
+"June 2025"
+],
+"comps": [
+"H443/03"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 3,
+"Set-text translation": 1,
+"Literary analysis (15 marks)": 1,
+"Essay": 1
+}
+},
+{
+"slug": "tacitus-histories-i",
+"name": "Tacitus Histories I",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 51,
+"marks": 305,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H043/02",
+"H443/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 27,
+"Literary analysis (6 marks)": 3,
+"Set-text translation": 8,
+"Literary analysis (8 marks)": 2,
+"Essay": 5,
+"Literary analysis (15 marks)": 6
+}
+},
+{
+"slug": "tibullus",
+"name": "Tibullus",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 84,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H043/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Essay": 3,
+"Short answer": 3,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "virgil-aeneid-ii",
+"name": "Virgil Aeneid II",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 30,
+"marks": 155,
+"series": [
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H043/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 17,
+"Literary analysis (8 marks)": 4,
+"Set-text translation": 4,
+"Essay": 3,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "virgil-aeneid-viii",
+"name": "Virgil Aeneid VIII",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 20,
+"marks": 96,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H043/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Set-text translation": 3,
+"Short answer": 12,
+"Literary analysis (8 marks)": 2,
+"Essay": 1,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "virgil-aeneid-x",
+"name": "Virgil Aeneid X",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 14,
+"marks": 94,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H443/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Literary analysis (15 marks)": 2,
+"Short answer": 8,
+"Set-text translation": 2,
+"Essay": 2
+}
+},
+{
+"slug": "virgil-aeneid-xi",
+"name": "Virgil Aeneid XI",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 51,
+"marks": 305,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H043/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 27,
+"Set-text translation": 8,
+"Literary analysis (8 marks)": 4,
+"Essay": 5,
+"Literary analysis (15 marks)": 6,
+"Literary analysis (6 marks)": 1
+}
+},
+{
+"slug": "virgil-aeneid-xii",
+"name": "Virgil Aeneid XII",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 44,
+"marks": 230,
+"series": [
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H043/02",
+"H443/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 26,
+"Literary analysis (6 marks)": 2,
+"Literary analysis (8 marks)": 2,
+"Set-text translation": 6,
+"Essay": 4,
+"Literary analysis (15 marks)": 4
+}
+}
+]

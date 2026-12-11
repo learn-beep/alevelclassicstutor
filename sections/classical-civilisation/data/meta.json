@@ -1,0 +1,45 @@
+{
+ "types": [
+  {
+   "title": "Short answer",
+   "slug": "short-answer",
+   "n": 422
+  },
+  {
+   "title": "10-mark source question",
+   "slug": "10-mark-source-question",
+   "n": 140
+  },
+  {
+   "title": "8-mark source question",
+   "slug": "8-mark-source-question",
+   "n": 56
+  },
+  {
+   "title": "16-mark essay",
+   "slug": "16-mark-essay",
+   "n": 28
+  },
+  {
+   "title": "20-mark essay",
+   "slug": "20-mark-essay",
+   "n": 77
+  },
+  {
+   "title": "25-mark essay",
+   "slug": "25-mark-essay",
+   "n": 56
+  },
+  {
+   "title": "30-mark essay",
+   "slug": "30-mark-essay",
+   "n": 133
+  }
+ ],
+ "firstSeries": "June 2018",
+ "latestSeries": "June 2025",
+ "questions": 912,
+ "papers": 84,
+ "topics": 58,
+ "withReport": 595
+}

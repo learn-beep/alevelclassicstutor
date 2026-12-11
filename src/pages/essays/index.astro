@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { S, allQuestions, allTopics, GROUPS, SINCE, ESSAY_TYPES, seriesOrder, lvl } from '../../lib/data';
+const essays = allQuestions.filter((q) => ESSAY_TYPES.includes(q.format)).sort((a, b) => seriesOrder(b.series) - seriesOrder(a.series));
+const byTopic = allTopics.map((t) => [t, essays.filter((q) => q.topics[0] === t.slug || (t.kind === 'text' && q.topics.includes(t.slug)))]).filter(([, qs]) => qs.length);
+const byGroup = GROUPS.map((g) => [g, byTopic.filter(([t]) => t.group === g[0])]).filter(([, l]) => l.length);
+const marks = [...new Set(essays.map((q) => q.marks))].sort((a, b) => a - b);
+---
+<Base title={`Every ${S.full} essay question since ${SINCE}, by topic`} description={`All ${essays.length} essay questions set on OCR A-level and AS ${S.subject} since ${SINCE}, grouped by topic, with the series each was set and a link to its mark scheme.`} context="essays">
+  <h1>Every essay title</h1>
+  <p>{essays.length} essay questions ({marks.join(', ')} marks) set since {SINCE}, grouped by {S.sortedBy}. Each title links to the question with its mark scheme, OCR's marking grid and the examiner's comment. {S.essayNote}</p>
+  <p class="muted">Jump to: {byGroup.map(([g], i) => <>{i ? ' · ' : ''}<a href={`#e${i + 1}`}>{g[0]}</a></>)}</p>
+  {byGroup.map(([g, list], i) => <><h2 class="strand-head" id={`e${i + 1}`}>{g[0]}</h2>
+  {list.map(([t, qs]) => <><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({qs.length})</span></h3>
+    <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>Marks</th><th>Title</th></tr></thead>
+    <tbody>{qs.map((q) => <tr><td>{q.series}</td><td>{lvl(q)} {q.spec}/{q.comp} Q{q.question}</td><td>{q.marks}</td><td><a href={`/questions/${t.slug}/#${q.id}`}>{q.title.slice(0, 320)}</a></td></tr>)}</tbody></table></div></>)}</>)}
+</Base>

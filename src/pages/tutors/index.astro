@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import tutors from '../../data/tutors.json';
+const tutor = tutors[0];
+const title = 'A-level Classical Civilisation, Latin and Greek tutors: online one-to-one lessons';
+const desc = 'Online one-to-one tutoring for OCR A-level and AS Classical Civilisation, Latin and Classical Greek. Paid trial lesson, no packages, lesson by lesson.';
+---
+<Base title={title} description={desc} context="tutors" leadLine="Tell us the subject, the year group, the target grade and your availability, and we will arrange a trial lesson.">
+  {tutor ? <>
+    <div class="tutor-head">
+      {tutor.photo && <img class="tutor-photo" src={tutor.photo} alt={tutor.name} width="160" height="160" />}
+      <div><h1>Your tutor: {tutor.name}</h1><p class="muted">{tutor.title}</p></div>
+    </div>
+    {tutor.bio.map((p) => <p>{p}</p>)}
+    <h2>What {tutor.name} offers</h2>
+    <ul>{tutor.offers.map((o) => <li>{o}</li>)}</ul>
+  </> : <>
+    <h1>Classical Civilisation, Latin and Greek tutoring</h1>
+    <p>Online one-to-one lessons for AS and A-level Classical Civilisation, Latin and Classical Greek on the OCR specifications. Language lessons work on unseen translation, comprehension, grammar and prose composition from real papers; literature and Classical Civilisation lessons work on the set texts and on essays marked against OCR's grids.</p>
+    <h2>What the lessons cover</h2>
+    <ul>
+      <li>One-to-one online sessions for Year 12 and Year 13, at a regular weekly slot</li>
+      <li>Unseen translations, commentary answers and essays marked against OCR's mark schemes, with written feedback</li>
+      <li>Past-paper walk-throughs before the exams</li>
+    </ul>
+  </>}
+  <h2>Fees and how it works</h2>
+  <ul>
+    <li><strong>{tutor?.fee || 'Fee on enquiry'}</strong>, online, one-to-one. The first lesson is a paid trial{tutor?.fee ? ' at the same rate' : ''}; if it isn't right for you there is no obligation to continue.</li>
+    <li>No packages and nothing to buy in advance: you pay lesson by lesson.</li>
+    <li>Most students have one or two lessons a week at a regular slot, which is what moves a grade.</li>
+  </ul>
+  <ol>
+    <li>Message us on WhatsApp or send the enquiry form with the year, target grade and the times that work for you.</li>
+    <li>{tutor ? tutor.name : 'The tutor'} gets in touch to arrange the trial lesson.</li>
+    <li>Lessons are booked directly with {tutor ? (tutor.pronoun || 'them') : 'the tutor'} from then on.</li>
+  </ol>
+  {tutor?.reviews?.length > 0 && <>
+    <h2>What students say</h2>
+    {tutor.reviews.map((r) => <blockquote class="review"><p>{r.text}</p><footer>{'★'.repeat(r.stars)} {r.who}, {r.when}</footer></blockquote>)}
+    <p class="muted">{tutor.reviewSource}.</p>
+  </>}
+</Base>

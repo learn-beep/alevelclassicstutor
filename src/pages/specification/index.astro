@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import Hint from '../../components/Hint.astro';
+import spec from '../../data/spec.json';
+import { S, allTopics } from '../../lib/data';
+const sections: any[] = spec as any[];
+const total = sections.reduce((n, s) => n + s.statements.length, 0);
+const areas = [...new Set(sections.map((s) => s.area))];
+const gram = (id, k) => allTopics.find((t) => t.kind === 'grammar' && t.code === `${id}${k}`);
+---
+<Base title={`${S.full} specification checklist (${S.codes}), tickable`} description={`Every content line of the OCR AS and A-level ${S.subject} specification as a tickable checklist, with links to the past-paper questions for each part.`} context="specification">
+  <h1>Specification checklist</h1>
+  <p>{S.specIntro} Tick what you're confident with; ticks are saved in this browser only.</p>
+  <Hint id="ticks" text="Ticks are saved in this browser only, no account needed." />
+  <p class="muted"><span id="done">0</span> of {total} ticked · <button class="chip" type="button" id="clear">Clear my ticks</button></p>
+  {areas.map((a) => (
+    <>
+      <h2 class="strand-head">{a}</h2>
+      {sections.filter((s) => s.area === a).map((s) => (
+        <section>
+          <h3>{s.code} {s.title}{s.aLevelOnly && <span class="pill pill-medium" style="margin-left:.4rem">A level only</span>}</h3>
+          <ul class="spec-list">
+            {s.statements.map((st) => (
+              <li><label><input type="checkbox" data-spec={st.id} /><span><strong>{st.id}</strong> {st.short || st.text}</span></label> {st.topics[0] && <a class="small-text" href={`/questions/${st.topics[0]}/`}>questions</a>}
+                {st.points?.length > 0 && <details class="small-text"><summary>Content</summary><ul>{st.points.map((p) => <li>{p.t}{gram(st.id, p.k) && <> <a href={`/questions/${gram(st.id, p.k).slug}/`}>questions</a></>}{p.i?.length > 0 && <ul>{p.i.map((x) => <li>{x}</li>)}</ul>}</li>)}</ul></details>}</li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </>
+  ))}
+  <script>
+    const KEY = 'malt-spec';
+    const boxes = document.querySelectorAll('input[data-spec]');
+    const done = document.getElementById('done');
+    let state = {};
+    try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+    const paint = () => { let n = 0; boxes.forEach((b) => { b.checked = !!state[b.dataset.spec]; if (b.checked) n++; }); done.textContent = String(n); };
+    boxes.forEach((b) => b.addEventListener('change', () => { state[b.dataset.spec] = b.checked; try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} paint(); }));
+    document.getElementById('clear').addEventListener('click', () => { state = {}; try { localStorage.removeItem(KEY); } catch {} paint(); });
+    paint();
+  </script>
+</Base>

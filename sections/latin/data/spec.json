@@ -1,0 +1,442 @@
+[
+{
+"code": "1.1",
+"title": "Unseen Latin into English",
+"area": "Unseen translation and comprehension",
+"theme": 1,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "1.1.1",
+"short": "Unseen prose translation",
+"text": "Unseen prose translation: translate a passage of unseen narrative prose into English (A level H443/01: Livy; AS H043/01: confected or adapted prose)",
+"points": [
+{
+"k": "a",
+"t": "translate a passage of unseen narrative prose into English (A level H443/01: Livy; AS H043/01: confected or adapted prose)",
+"i": []
+}
+],
+"topics": [
+"unseen-prose-translation"
+]
+},
+{
+"id": "1.1.2",
+"short": "Unseen verse translation",
+"text": "Unseen verse translation: translate a passage of unseen verse into English (H443/01: Ovid)",
+"points": [
+{
+"k": "a",
+"t": "translate a passage of unseen verse into English (H443/01: Ovid)",
+"i": []
+}
+],
+"topics": [
+"unseen-verse-translation"
+]
+},
+{
+"id": "1.1.3",
+"short": "Scansion of unseen verse",
+"text": "Scansion of unseen verse: scan two lines of unseen verse",
+"points": [
+{
+"k": "a",
+"t": "scan two lines of unseen verse",
+"i": []
+}
+],
+"topics": [
+"scansion-of-unseen-verse"
+]
+},
+{
+"id": "1.1.4",
+"short": "Comprehension of an unseen passage",
+"text": "Comprehension of an unseen passage: understanding of individual words, phrases or sentences of an unseen prose passage, answered in English; translation into English of part of the comprehension passage",
+"points": [
+{
+"k": "a",
+"t": "understanding of individual words, phrases or sentences of an unseen prose passage, answered in English",
+"i": []
+},
+{
+"k": "b",
+"t": "translation into English of part of the comprehension passage",
+"i": []
+}
+],
+"topics": [
+"comprehension-of-an-unseen-passage"
+]
+}
+]
+},
+{
+"code": "2.1",
+"title": "English into Latin",
+"area": "Composition into Latin",
+"theme": 2,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "2.1.1",
+"short": "Prose composition",
+"text": "Prose composition: translate unseen material (a passage of at least 100 words) from English into Latin",
+"points": [
+{
+"k": "a",
+"t": "translate unseen material (a passage of at least 100 words) from English into Latin",
+"i": []
+}
+],
+"topics": [
+"prose-composition"
+]
+},
+{
+"id": "2.1.2",
+"short": "English into Latin sentences (AS only)",
+"text": "English into Latin sentences (AS only): translate five sentences from English into Latin using the restricted accidence and syntax of Appendix 5e (AS H043/01)",
+"points": [
+{
+"k": "a",
+"t": "translate five sentences from English into Latin using the restricted accidence and syntax of Appendix 5e (AS H043/01)",
+"i": []
+}
+],
+"topics": [
+"english-into-latin-sentences"
+]
+}
+]
+},
+{
+"code": "3.1",
+"title": "Accidence (Appendix 5d)",
+"area": "Accidence",
+"theme": 3,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "3.1.1",
+"short": "Accidence",
+"text": "Accidence: nouns of all standard types, together with bos, domus, Iuppiter and vis; adjectives of all standard types, from all three declensions, including dives, pauper and vetus; adverbs; comparison of adjectives and adverbs; pronouns and pronominal adjectives and related forms; verbs of all standard types from all conjugations in all moods, voices and tenses; deponent, semi-deponent, defective, irregular and impersonal verbs, including the impersonal passive of intransitive verbs; compound verbs of regular formation using the common prefixes, with associated consonant and vowel changes; cardinal numbers 1–1000 and ordinal numbers 1st–10th; uses of prepositions",
+"points": [
+{
+"k": "a",
+"t": "nouns of all standard types, together with bos, domus, Iuppiter and vis",
+"i": []
+},
+{
+"k": "b",
+"t": "adjectives of all standard types, from all three declensions, including dives, pauper and vetus",
+"i": []
+},
+{
+"k": "c",
+"t": "adverbs",
+"i": []
+},
+{
+"k": "d",
+"t": "comparison of adjectives and adverbs",
+"i": []
+},
+{
+"k": "e",
+"t": "pronouns and pronominal adjectives and related forms",
+"i": []
+},
+{
+"k": "f",
+"t": "verbs of all standard types from all conjugations in all moods, voices and tenses",
+"i": []
+},
+{
+"k": "g",
+"t": "deponent, semi-deponent, defective, irregular and impersonal verbs, including the impersonal passive of intransitive verbs",
+"i": []
+},
+{
+"k": "h",
+"t": "compound verbs of regular formation using the common prefixes, with associated consonant and vowel changes",
+"i": []
+},
+{
+"k": "i",
+"t": "cardinal numbers 1–1000 and ordinal numbers 1st–10th",
+"i": []
+},
+{
+"k": "j",
+"t": "uses of prepositions",
+"i": []
+}
+],
+"topics": [
+"accidence"
+]
+}
+]
+},
+{
+"code": "4.1",
+"title": "Syntax (Appendix 5d)",
+"area": "Syntax",
+"theme": 4,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "4.1.1",
+"short": "Syntax of the sentence",
+"text": "Syntax of the sentence: standard patterns of case usage; negation; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative, historic); uses of the participle (including ablative absolute); uses of the subjunctive (e.g. potential, generic; as main verb, e.g. wishes); comparison (including the ablative of comparison); uses of the gerund and gerundive (including the gerundive of obligation); constructions using quominus and quin (A level only); use of dum (and dummodo) to mean ‘provided that’",
+"points": [
+{
+"k": "a",
+"t": "standard patterns of case usage",
+"i": []
+},
+{
+"k": "b",
+"t": "negation",
+"i": []
+},
+{
+"k": "c",
+"t": "direct statement, question (including deliberative) and command",
+"i": []
+},
+{
+"k": "d",
+"t": "prohibitions, exhortations and wishes",
+"i": []
+},
+{
+"k": "e",
+"t": "uses of the infinitive (as subject, as complement, prolative, historic)",
+"i": []
+},
+{
+"k": "f",
+"t": "uses of the participle (including ablative absolute)",
+"i": []
+},
+{
+"k": "g",
+"t": "uses of the subjunctive (e.g. potential, generic; as main verb, e.g. wishes)",
+"i": []
+},
+{
+"k": "h",
+"t": "comparison (including the ablative of comparison)",
+"i": []
+},
+{
+"k": "i",
+"t": "uses of the gerund and gerundive (including the gerundive of obligation)",
+"i": []
+},
+{
+"k": "j",
+"t": "constructions using quominus and quin (A level only)",
+"i": []
+},
+{
+"k": "k",
+"t": "use of dum (and dummodo) to mean ‘provided that’",
+"i": []
+}
+],
+"topics": []
+}
+]
+},
+{
+"code": "4.2",
+"title": "Subordinate clauses (Appendix 5d)",
+"area": "Syntax",
+"theme": 4,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "4.2.1",
+"short": "Subordinate clauses",
+"text": "Subordinate clauses: indirect statement (including extended oratio obliqua), question, command and prohibition; description (relative clauses, including common uses with the subjunctive); purpose (including uses of the gerund and gerundive); result (including the use of the comparative with quam ut); conditional; causal; temporal; subordinate clauses within indirect speech; fearing, prevention and precaution (AS: fearing only); concessive; comparative",
+"points": [
+{
+"k": "a",
+"t": "indirect statement (including extended oratio obliqua), question, command and prohibition",
+"i": []
+},
+{
+"k": "b",
+"t": "description (relative clauses, including common uses with the subjunctive)",
+"i": []
+},
+{
+"k": "c",
+"t": "purpose (including uses of the gerund and gerundive)",
+"i": []
+},
+{
+"k": "d",
+"t": "result (including the use of the comparative with quam ut)",
+"i": []
+},
+{
+"k": "e",
+"t": "conditional",
+"i": []
+},
+{
+"k": "f",
+"t": "causal",
+"i": []
+},
+{
+"k": "g",
+"t": "temporal",
+"i": []
+},
+{
+"k": "h",
+"t": "subordinate clauses within indirect speech",
+"i": []
+},
+{
+"k": "i",
+"t": "fearing, prevention and precaution (AS: fearing only)",
+"i": []
+},
+{
+"k": "j",
+"t": "concessive",
+"i": []
+},
+{
+"k": "k",
+"t": "comparative",
+"i": []
+}
+],
+"topics": []
+}
+]
+},
+{
+"code": "5.1",
+"title": "Set texts (Components 03, 04; AS 02)",
+"area": "Literature: set texts",
+"theme": 5,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "5.1.1",
+"short": "Set text translation",
+"text": "Set text translation: translate passages of each set text into English",
+"points": [
+{
+"k": "a",
+"t": "translate passages of each set text into English",
+"i": []
+}
+],
+"topics": []
+},
+{
+"id": "5.1.2",
+"short": "Understanding the set text",
+"text": "Understanding the set text: understand and respond to passage(s) from a set text (comprehension); knowledge and understanding of the wider context of a set text; social, cultural and historical contexts for the set texts, their authors and audiences; historical and/or cultural knowledge needed to understand or evaluate a given phrase, sentence or passage",
+"points": [
+{
+"k": "a",
+"t": "understand and respond to passage(s) from a set text (comprehension)",
+"i": []
+},
+{
+"k": "b",
+"t": "knowledge and understanding of the wider context of a set text",
+"i": []
+},
+{
+"k": "c",
+"t": "social, cultural and historical contexts for the set texts, their authors and audiences",
+"i": []
+},
+{
+"k": "d",
+"t": "historical and/or cultural knowledge needed to understand or evaluate a given phrase, sentence or passage",
+"i": []
+}
+],
+"topics": []
+},
+{
+"id": "5.1.3",
+"short": "Literary analysis",
+"text": "Literary analysis: literary style and literary techniques, described with appropriate technical terms; characterisation; strength of argument; literary meaning",
+"points": [
+{
+"k": "a",
+"t": "literary style and literary techniques, described with appropriate technical terms",
+"i": []
+},
+{
+"k": "b",
+"t": "characterisation",
+"i": []
+},
+{
+"k": "c",
+"t": "strength of argument",
+"i": []
+},
+{
+"k": "d",
+"t": "literary meaning",
+"i": []
+}
+],
+"topics": []
+},
+{
+"id": "5.1.4",
+"short": "Extended response",
+"text": "Extended response: write at length, drawing upon a study of a set text; material read in English translation (literary context); select relevant information to support an argument and analyse and summarise findings",
+"points": [
+{
+"k": "a",
+"t": "write at length, drawing upon a study of a set text",
+"i": []
+},
+{
+"k": "b",
+"t": "material read in English translation (literary context)",
+"i": []
+},
+{
+"k": "c",
+"t": "select relevant information to support an argument and analyse and summarise findings",
+"i": []
+}
+],
+"topics": []
+},
+{
+"id": "5.1.5",
+"short": "Metre of the set verse texts",
+"text": "Metre of the set verse texts: knowledge and understanding of the verse set texts, including metre",
+"points": [
+{
+"k": "a",
+"t": "knowledge and understanding of the verse set texts, including metre",
+"i": []
+}
+],
+"topics": []
+}
+]
+}
+]

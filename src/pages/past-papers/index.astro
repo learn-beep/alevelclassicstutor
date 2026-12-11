@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { S, allPapers, MATERIALS, FIRST_SERIES, LATEST_SERIES, SINCE, seriesOrder } from '../../lib/data';
+const seriesList = [...new Set(allPapers.map((p) => p.series))].sort((a, b) => seriesOrder(b) - seriesOrder(a));
+const specs = [...new Set(allPapers.map((p) => p.spec))].sort((a, b) => (a.includes('H4') ? -1 : 1) - (b.includes('H4') ? -1 : 1));
+const comps = (spec) => [...new Map(allPapers.filter((p) => p.spec === spec).map((p) => [p.comp, p.paper])).entries()].sort((a, b) => a[0].localeCompare(b[0]));
+const cell = (series, spec, comp) => allPapers.find((p) => p.series === series && p.spec === spec && p.comp === comp);
+---
+<Base title={`${S.full} past papers (${S.codes}) ${SINCE}–${LATEST_SERIES.split(' ')[1]} with question-by-question tables`} description={`Every OCR A-level and AS ${S.subject} paper from ${FIRST_SERIES} to ${LATEST_SERIES}: each question with its topic, passage, mark scheme and examiner's comment.`} context="past-papers">
+  <h1>OCR {S.subject} past papers</h1>
+  <p>Every series from {FIRST_SERIES} to {LATEST_SERIES}: {allPapers.length} papers. Each paper page lists every question with its topic and type, and shows the questions with their passages, mark schemes and examiner's comments. There were no summer exams in 2020 or 2021; the autumn series held instead are included.</p>
+  <p><a class="btn" href={MATERIALS} rel="noopener">OCR's own papers, mark schemes and reports</a></p>
+  {specs.map((spec) => <>
+    <h2>{spec.startsWith('H4') ? 'A level' : 'AS'} ({spec})</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Series</th>{comps(spec).map(([c]) => <th>{c}</th>)}</tr></thead>
+      <tbody>{seriesList.filter((s) => allPapers.some((p) => p.series === s && p.spec === spec)).map((s) => <tr><td>{s}</td>{comps(spec).map(([c]) => { const p = cell(s, spec, c); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{c}</a> : '—'}</td>; })}</tr>)}</tbody>
+    </table></div>
+    <ul>{comps(spec).map(([c, name]) => <li><strong>{spec}/{c}</strong>: {name}</li>)}</ul>
+  </>)}
+  <p class="muted">{S.papersNote} A dash means the paper was not sat in that series or we do not hold it. The June 2026 papers will be added when OCR releases them to the public.</p>
+</Base>

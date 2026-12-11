@@ -1,0 +1,442 @@
+[
+{
+"code": "1.1",
+"title": "Unseen Greek into English",
+"area": "Unseen translation and comprehension",
+"theme": 1,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "1.1.1",
+"short": "Unseen prose translation",
+"text": "Unseen prose translation: translate a passage of unseen narrative prose into English (A level H444/01: a prose author named in the specification for the series; AS H044/01: confected or adapted prose)",
+"points": [
+{
+"k": "a",
+"t": "translate a passage of unseen narrative prose into English (A level H444/01: a prose author named in the specification for the series; AS H044/01: confected or adapted prose)",
+"i": []
+}
+],
+"topics": [
+"unseen-prose-translation"
+]
+},
+{
+"id": "1.1.2",
+"short": "Unseen verse translation",
+"text": "Unseen verse translation: translate a passage of unseen verse into English (H444/01: a verse author named in the specification for the series, iambic trimeter)",
+"points": [
+{
+"k": "a",
+"t": "translate a passage of unseen verse into English (H444/01: a verse author named in the specification for the series, iambic trimeter)",
+"i": []
+}
+],
+"topics": [
+"unseen-verse-translation"
+]
+},
+{
+"id": "1.1.3",
+"short": "Scansion of unseen verse",
+"text": "Scansion of unseen verse: scan two lines of verse",
+"points": [
+{
+"k": "a",
+"t": "scan two lines of verse",
+"i": []
+}
+],
+"topics": [
+"scansion-of-unseen-verse"
+]
+},
+{
+"id": "1.1.4",
+"short": "Comprehension of an unseen passage",
+"text": "Comprehension of an unseen passage: understanding of individual words, phrases or sentences of an unseen prose passage, answered in English (A level H444/02: a passage of oratory; AS H044/01: adapted narrative prose); translation into English of part of the comprehension passage; questions on syntax and accidence (A level H444/02)",
+"points": [
+{
+"k": "a",
+"t": "understanding of individual words, phrases or sentences of an unseen prose passage, answered in English (A level H444/02: a passage of oratory; AS H044/01: adapted narrative prose)",
+"i": []
+},
+{
+"k": "b",
+"t": "translation into English of part of the comprehension passage",
+"i": []
+},
+{
+"k": "c",
+"t": "questions on syntax and accidence (A level H444/02)",
+"i": []
+}
+],
+"topics": [
+"comprehension-of-an-unseen-passage"
+]
+}
+]
+},
+{
+"code": "2.1",
+"title": "English into Greek",
+"area": "Composition into Greek",
+"theme": 2,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "2.1.1",
+"short": "Prose composition",
+"text": "Prose composition: translate unseen material from English into Classical Greek, writing breathing marks (accents are not expected)",
+"points": [
+{
+"k": "a",
+"t": "translate unseen material from English into Classical Greek, writing breathing marks (accents are not expected)",
+"i": []
+}
+],
+"topics": [
+"prose-composition"
+]
+},
+{
+"id": "2.1.2",
+"short": "English into Greek sentences (AS only)",
+"text": "English into Greek sentences (AS only): translate five sentences from English into Classical Greek using the restricted accidence and syntax of Appendix 5e (AS H044/01)",
+"points": [
+{
+"k": "a",
+"t": "translate five sentences from English into Classical Greek using the restricted accidence and syntax of Appendix 5e (AS H044/01)",
+"i": []
+}
+],
+"topics": [
+"english-into-greek-sentences"
+]
+}
+]
+},
+{
+"code": "3.1",
+"title": "Accidence (Appendix 5d)",
+"area": "Accidence",
+"theme": 3,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "3.1.1",
+"short": "Accidence",
+"text": "Accidence: the definite and indefinite article; nouns of all standard and common irregular types; adjectives of all standard and common irregular types; adverbs; comparison of adjectives and adverbs (AS: those contained in the Defined Vocabulary List); pronouns and pronominal adjectives and related forms; verbs of all standard types, common irregular, impersonal and defective verbs from both conjugations in all moods, voices and tenses (AS: a knowledge of 3rd person imperatives is not required); compound verbs of regular formation using all the common prefixes, including associated consonant and vowel changes, and where the prefix retains its normal meaning; cardinal numbers 1–1000 and ordinal numbers 1st–10th; uses of prepositions",
+"points": [
+{
+"k": "a",
+"t": "the definite and indefinite article",
+"i": []
+},
+{
+"k": "b",
+"t": "nouns of all standard and common irregular types",
+"i": []
+},
+{
+"k": "c",
+"t": "adjectives of all standard and common irregular types",
+"i": []
+},
+{
+"k": "d",
+"t": "adverbs",
+"i": []
+},
+{
+"k": "e",
+"t": "comparison of adjectives and adverbs (AS: those contained in the Defined Vocabulary List)",
+"i": []
+},
+{
+"k": "f",
+"t": "pronouns and pronominal adjectives and related forms",
+"i": []
+},
+{
+"k": "g",
+"t": "verbs of all standard types, common irregular, impersonal and defective verbs from both conjugations in all moods, voices and tenses (AS: a knowledge of 3rd person imperatives is not required)",
+"i": []
+},
+{
+"k": "h",
+"t": "compound verbs of regular formation using all the common prefixes, including associated consonant and vowel changes, and where the prefix retains its normal meaning",
+"i": []
+},
+{
+"k": "i",
+"t": "cardinal numbers 1–1000 and ordinal numbers 1st–10th",
+"i": []
+},
+{
+"k": "j",
+"t": "uses of prepositions",
+"i": []
+}
+],
+"topics": [
+"accidence"
+]
+}
+]
+},
+{
+"code": "4.1",
+"title": "Syntax (Appendix 5d)",
+"area": "Syntax",
+"theme": 4,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "4.1.1",
+"short": "Syntax of the sentence",
+"text": "Syntax of the sentence: standard patterns of case usage; negation, including compound negatives; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative and with the definite article); uses of the participle (including genitive absolute); comparison (including the genitive of comparison); verbal nouns and adjectives; uses of ἄν",
+"points": [
+{
+"k": "a",
+"t": "standard patterns of case usage",
+"i": []
+},
+{
+"k": "b",
+"t": "negation, including compound negatives",
+"i": []
+},
+{
+"k": "c",
+"t": "direct statement, question (including deliberative) and command",
+"i": []
+},
+{
+"k": "d",
+"t": "prohibitions, exhortations and wishes",
+"i": []
+},
+{
+"k": "e",
+"t": "uses of the infinitive (as subject, as complement, prolative and with the definite article)",
+"i": []
+},
+{
+"k": "f",
+"t": "uses of the participle (including genitive absolute)",
+"i": []
+},
+{
+"k": "g",
+"t": "comparison (including the genitive of comparison)",
+"i": []
+},
+{
+"k": "h",
+"t": "verbal nouns and adjectives",
+"i": []
+},
+{
+"k": "i",
+"t": "uses of ἄν",
+"i": []
+}
+],
+"topics": []
+}
+]
+},
+{
+"code": "4.2",
+"title": "Subordinate clauses (Appendix 5d)",
+"area": "Syntax",
+"theme": 4,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "4.2.1",
+"short": "Subordinate clauses",
+"text": "Subordinate clauses: indirect statement (including extended reported speech), question, command and prohibition; description (relative clauses and participial constructions); purpose; result; conditional; causal; temporal; indefinite; subordinate clauses within indirect speech; fearing, prevention and precaution; concessive; comparative",
+"points": [
+{
+"k": "a",
+"t": "indirect statement (including extended reported speech), question, command and prohibition",
+"i": []
+},
+{
+"k": "b",
+"t": "description (relative clauses and participial constructions)",
+"i": []
+},
+{
+"k": "c",
+"t": "purpose",
+"i": []
+},
+{
+"k": "d",
+"t": "result",
+"i": []
+},
+{
+"k": "e",
+"t": "conditional",
+"i": []
+},
+{
+"k": "f",
+"t": "causal",
+"i": []
+},
+{
+"k": "g",
+"t": "temporal",
+"i": []
+},
+{
+"k": "h",
+"t": "indefinite",
+"i": []
+},
+{
+"k": "i",
+"t": "subordinate clauses within indirect speech",
+"i": []
+},
+{
+"k": "j",
+"t": "fearing, prevention and precaution",
+"i": []
+},
+{
+"k": "k",
+"t": "concessive",
+"i": []
+},
+{
+"k": "l",
+"t": "comparative",
+"i": []
+}
+],
+"topics": []
+}
+]
+},
+{
+"code": "5.1",
+"title": "Set texts (Components 03, 04; AS 02)",
+"area": "Literature: set texts",
+"theme": 5,
+"aLevelOnly": false,
+"statements": [
+{
+"id": "5.1.1",
+"short": "Set text translation",
+"text": "Set text translation: translate a passage of each set text into English",
+"points": [
+{
+"k": "a",
+"t": "translate a passage of each set text into English",
+"i": []
+}
+],
+"topics": []
+},
+{
+"id": "5.1.2",
+"short": "Understanding the set text",
+"text": "Understanding the set text: understand and respond to passage(s) from a set text (comprehension); knowledge and understanding of the wider context of a set text; social, cultural and historical contexts for the set texts, their authors and audiences; historical and/or cultural knowledge needed to understand or evaluate a given phrase, sentence or passage",
+"points": [
+{
+"k": "a",
+"t": "understand and respond to passage(s) from a set text (comprehension)",
+"i": []
+},
+{
+"k": "b",
+"t": "knowledge and understanding of the wider context of a set text",
+"i": []
+},
+{
+"k": "c",
+"t": "social, cultural and historical contexts for the set texts, their authors and audiences",
+"i": []
+},
+{
+"k": "d",
+"t": "historical and/or cultural knowledge needed to understand or evaluate a given phrase, sentence or passage",
+"i": []
+}
+],
+"topics": []
+},
+{
+"id": "5.1.3",
+"short": "Literary analysis",
+"text": "Literary analysis: literary style and literary techniques, described with appropriate technical terms; characterisation; strength of argument; literary meaning",
+"points": [
+{
+"k": "a",
+"t": "literary style and literary techniques, described with appropriate technical terms",
+"i": []
+},
+{
+"k": "b",
+"t": "characterisation",
+"i": []
+},
+{
+"k": "c",
+"t": "strength of argument",
+"i": []
+},
+{
+"k": "d",
+"t": "literary meaning",
+"i": []
+}
+],
+"topics": []
+},
+{
+"id": "5.1.4",
+"short": "Extended response",
+"text": "Extended response: write at length, drawing upon a study of a set text; material read in English translation (literary context); select relevant information to support an argument and analyse and summarise findings",
+"points": [
+{
+"k": "a",
+"t": "write at length, drawing upon a study of a set text",
+"i": []
+},
+{
+"k": "b",
+"t": "material read in English translation (literary context)",
+"i": []
+},
+{
+"k": "c",
+"t": "select relevant information to support an argument and analyse and summarise findings",
+"i": []
+}
+],
+"topics": []
+},
+{
+"id": "5.1.5",
+"short": "Metre of the set verse texts",
+"text": "Metre of the set verse texts: knowledge and understanding of the verse set texts, including metre",
+"points": [
+{
+"k": "a",
+"t": "knowledge and understanding of the verse set texts, including metre",
+"i": []
+}
+],
+"topics": []
+}
+]
+}
+]

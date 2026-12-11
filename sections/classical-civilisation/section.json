@@ -1,0 +1,186 @@
+{
+ "slug": "classical-civilisation",
+ "subject": "Classical Civilisation",
+ "short": "Class Civ",
+ "full": "OCR A-level Classical Civilisation",
+ "codes": "H408 and AS H008",
+ "codesLine": "OCR A Level H408 and AS Level H008: The world of the hero, the four Culture and the arts components and the four Beliefs and ideas components.",
+ "materials": "https://www.ocr.org.uk/qualifications/as-and-a-level/classical-civilisation-h008-h408-from-2017/assessment/",
+ "description": "Free OCR A-level Classical Civilisation past-paper questions by component and key topic, with sources, mark schemes, examiner comments, practice and a Classical Civilisation tutor.",
+ "sortedBy": "component and key topic",
+ "searchHint": "e.g. Odyssey, Imperator, tragedy, Cleisthenes",
+ "groupsHead": "The nine components",
+ "groupsNote": "Every A-level student sits The world of the hero, one Culture and the arts component (21 to 24) and one Beliefs and ideas component (31 to 34).",
+ "groups": [
+  [
+   "The world of the hero",
+   "11",
+   1,
+   "book",
+   "A level H408/11: 2 hours 20, 100 marks, compulsory (Iliad or Odyssey, and the Aeneid). AS H008/11: 1 hour 30, 65 marks (Iliad or Odyssey)."
+  ],
+  [
+   "Greek theatre",
+   "21",
+   2,
+   "people",
+   "A level H408/21: 1 hour 45, 75 marks; students take one of the four Culture and the arts components. AS H008/21: 1 hour 30, 65 marks."
+  ],
+  [
+   "Imperial image",
+   "22",
+   2,
+   "globe",
+   "A level H408/22: 1 hour 45, 75 marks; students take one of the four Culture and the arts components. AS H008/22: 1 hour 30, 65 marks."
+  ],
+  [
+   "Invention of the barbarian",
+   "23",
+   2,
+   "globe",
+   "A level H408/23: 1 hour 45, 75 marks; students take one of the four Culture and the arts components."
+  ],
+  [
+   "Greek art",
+   "24",
+   2,
+   "curve",
+   "A level H408/24: 1 hour 45, 75 marks; students take one of the four Culture and the arts components."
+  ],
+  [
+   "Greek religion",
+   "31",
+   3,
+   "book",
+   "A level H408/31: 1 hour 45, 75 marks; students take one of the four Beliefs and ideas components."
+  ],
+  [
+   "Love and relationships",
+   "32",
+   3,
+   "people",
+   "A level H408/32: 1 hour 45, 75 marks; students take one of the four Beliefs and ideas components."
+  ],
+  [
+   "Politics of the late Republic",
+   "33",
+   4,
+   "scales",
+   "A level H408/33: 1 hour 45, 75 marks; students take one of the four Beliefs and ideas components."
+  ],
+  [
+   "Democracy and the Athenians",
+   "34",
+   4,
+   "scales",
+   "A level H408/34: 1 hour 45, 75 marks; students take one of the four Beliefs and ideas components."
+  ]
+ ],
+ "essayTypes": [
+  "16-mark essay",
+  "20-mark essay",
+  "25-mark essay",
+  "30-mark essay"
+ ],
+ "essayNote": "A-level papers set 20-mark and 30-mark essays; AS papers set 16-mark and 25-mark essays.",
+ "textsShort": "Sources",
+ "textsLong": "Texts and sources",
+ "textsBlurb": "Every question that names a prescribed text or source, so you can see which ones OCR asks about directly.",
+ "textsIntro": "The questions in A-level and AS Classical Civilisation that name a prescribed text or a prescribed visual or material source, most-asked first. Questions that leave the choice of evidence to you are not listed here: find those on the topic pages.",
+ "textsRotate": "Check the current specification for the prescribed texts and sources for your exam year.",
+ "specIntro": "The key topics of the OCR Classical Civilisation specifications (A Level H408 and AS Level H008), component by component, with what learners should have studied under each.",
+ "analysisBlocks": [
+  [
+   "The world of the hero",
+   [
+    "The world of the hero"
+   ]
+  ],
+  [
+   "Greek theatre",
+   [
+    "Greek theatre"
+   ]
+  ],
+  [
+   "Imperial image",
+   [
+    "Imperial image"
+   ]
+  ],
+  [
+   "Invention of the barbarian",
+   [
+    "Invention of the barbarian"
+   ]
+  ],
+  [
+   "Greek art",
+   [
+    "Greek art"
+   ]
+  ],
+  [
+   "Greek religion",
+   [
+    "Greek religion"
+   ]
+  ],
+  [
+   "Love and relationships",
+   [
+    "Love and relationships"
+   ]
+  ],
+  [
+   "Politics of the late Republic",
+   [
+    "Politics of the late Republic"
+   ]
+  ],
+  [
+   "Democracy and the Athenians",
+   [
+    "Democracy and the Athenians"
+   ]
+  ]
+ ],
+ "analysisNote": "papers offer a choice of essays, and The world of the hero offers the Iliad or the Odyssey, so every alternative is counted.",
+ "papersNote": "A level: 11 The world of the hero; 21 Greek theatre, 22 Imperial image, 23 Invention of the barbarian, 24 Greek art; 31 Greek religion, 32 Love and relationships, 33 Politics of the late Republic, 34 Democracy and the Athenians. AS: 11, 21 and 22.",
+ "rubrics": {
+  "H408/11": "The world of the hero: 2 hours 20 minutes, 100 marks. Answer on the Iliad or the Odyssey, and on the Aeneid; the paper prints both Homer options.",
+  "H008/11": "The world of the hero: 1 hour 30 minutes, 65 marks. Answer on the Iliad or the Odyssey; the paper prints both.",
+  "H408/21": "1 hour 45 minutes, 75 marks: short questions and source questions, then essays with a choice.",
+  "H408/22": "1 hour 45 minutes, 75 marks: short questions and source questions, then essays with a choice.",
+  "H408/23": "1 hour 45 minutes, 75 marks: short questions and source questions, then essays with a choice.",
+  "H408/24": "1 hour 45 minutes, 75 marks: short questions and source questions, then essays with a choice.",
+  "H408/31": "1 hour 45 minutes, 75 marks: short questions and source questions, then essays with a choice.",
+  "H408/32": "1 hour 45 minutes, 75 marks: short questions and source questions, then essays with a choice.",
+  "H408/33": "1 hour 45 minutes, 75 marks: short questions and source questions, then essays with a choice.",
+  "H408/34": "1 hour 45 minutes, 75 marks: short questions and source questions, then essays with a choice.",
+  "H008/21": "1 hour 30 minutes, 65 marks.",
+  "H008/22": "1 hour 30 minutes, 65 marks."
+ },
+ "typeIntros": {
+  "Short answer": "One- to four-mark questions on a printed passage or source.",
+  "10-mark source question": "The A-level stimulus question on a printed passage or source.",
+  "8-mark source question": "The AS stimulus question on a printed passage or source.",
+  "20-mark essay": "The shorter A-level essay, often comparing two printed passages or sources.",
+  "30-mark essay": "The long A-level essay, with a choice of titles.",
+  "16-mark essay": "The shorter AS essay.",
+  "25-mark essay": "The long AS essay, with a choice of titles."
+ },
+ "lead": "Essays stuck in the middle levels, or not sure which sources to use? Book a trial lesson with a Classical Civilisation tutor.",
+ "leadHead": "Work with an A-level Classical Civilisation tutor",
+ "waTutor": "an OCR Classical Civilisation Tutor",
+ "others": [
+  {
+   "name": "Latin",
+   "url": "/latin/"
+  },
+  {
+   "name": "Classical Greek",
+   "url": "/greek/"
+  }
+ ]
+}

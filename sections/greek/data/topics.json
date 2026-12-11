@@ -1,0 +1,1892 @@
+[
+{
+"slug": "unseen-prose-translation",
+"name": "Unseen prose translation",
+"group": "Language",
+"kind": "topic",
+"code": "1.1.1",
+"statements": [
+"1.1.1"
+],
+"statementText": {
+"1.1.1": "Unseen prose translation: translate a passage of unseen narrative prose into English (A level H444/01: a prose author named in the specification for the series; AS H044/01: confected or adapted prose)"
+},
+"points": {
+"1.1.1": [
+{
+"k": "a",
+"t": "translate a passage of unseen narrative prose into English (A level H444/01: a prose author named in the specification for the series; AS H044/01: confected or adapted prose)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 15,
+"marks": 785,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/01",
+"H444/01"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Unseen translation": 15
+}
+},
+{
+"slug": "unseen-verse-translation",
+"name": "Unseen verse translation",
+"group": "Language",
+"kind": "topic",
+"code": "1.1.2",
+"statements": [
+"1.1.2"
+],
+"statementText": {
+"1.1.2": "Unseen verse translation: translate a passage of unseen verse into English (H444/01: a verse author named in the specification for the series, iambic trimeter)"
+},
+"points": {
+"1.1.2": [
+{
+"k": "a",
+"t": "translate a passage of unseen verse into English (H444/01: a verse author named in the specification for the series, iambic trimeter)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 360,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H444/01"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Unseen translation": 8
+}
+},
+{
+"slug": "scansion-of-unseen-verse",
+"name": "Scansion of unseen verse",
+"group": "Language",
+"kind": "topic",
+"code": "1.1.3",
+"statements": [
+"1.1.3"
+],
+"statementText": {
+"1.1.3": "Scansion of unseen verse: scan two lines of verse"
+},
+"points": {
+"1.1.3": [
+{
+"k": "a",
+"t": "scan two lines of verse",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 40,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H444/01"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Scansion": 8
+}
+},
+{
+"slug": "comprehension-of-an-unseen-passage",
+"name": "Comprehension of an unseen passage",
+"group": "Language",
+"kind": "topic",
+"code": "1.1.4",
+"statements": [
+"1.1.4"
+],
+"statementText": {
+"1.1.4": "Comprehension of an unseen passage: understanding of individual words, phrases or sentences of an unseen prose passage, answered in English (A level H444/02: a passage of oratory; AS H044/01: adapted narrative prose); translation into English of part of the comprehension passage; questions on syntax and accidence (A level H444/02)"
+},
+"points": {
+"1.1.4": [
+{
+"k": "a",
+"t": "understanding of individual words, phrases or sentences of an unseen prose passage, answered in English (A level H444/02: a passage of oratory; AS H044/01: adapted narrative prose)",
+"i": []
+},
+{
+"k": "b",
+"t": "translation into English of part of the comprehension passage",
+"i": []
+},
+{
+"k": "c",
+"t": "questions on syntax and accidence (A level H444/02)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 159,
+"marks": 455,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 151,
+"Translation from the comprehension passage": 8
+}
+},
+{
+"slug": "prose-composition",
+"name": "Prose composition",
+"group": "Language",
+"kind": "topic",
+"code": "2.1.1",
+"statements": [
+"2.1.1"
+],
+"statementText": {
+"2.1.1": "Prose composition: translate unseen material from English into Classical Greek, writing breathing marks (accents are not expected)"
+},
+"points": {
+"2.1.1": [
+{
+"k": "a",
+"t": "translate unseen material from English into Classical Greek, writing breathing marks (accents are not expected)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 400,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H444/02"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Prose composition": 8
+}
+},
+{
+"slug": "english-into-greek-sentences",
+"name": "English into Greek sentences",
+"group": "Language",
+"kind": "topic",
+"code": "2.1.2",
+"statements": [
+"2.1.2"
+],
+"statementText": {
+"2.1.2": "English into Greek sentences (AS only): translate five sentences from English into Classical Greek using the restricted accidence and syntax of Appendix 5e (AS H044/01)"
+},
+"points": {
+"2.1.2": [
+{
+"k": "a",
+"t": "translate five sentences from English into Classical Greek using the restricted accidence and syntax of Appendix 5e (AS H044/01)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": true,
+"parts": 35,
+"marks": 175,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/01"
+],
+"levels": [
+"AS"
+],
+"types": {
+"English into Greek sentence": 35
+}
+},
+{
+"slug": "accidence",
+"name": "Accidence: forms of nouns, adjectives, pronouns and verbs",
+"group": "Grammar",
+"kind": "grammar",
+"code": "3.1.1",
+"statements": [
+"3.1.1"
+],
+"statementText": {
+"3.1.1": "Accidence: the definite and indefinite article; nouns of all standard and common irregular types; adjectives of all standard and common irregular types; adverbs; comparison of adjectives and adverbs (AS: those contained in the Defined Vocabulary List); pronouns and pronominal adjectives and related forms; verbs of all standard types, common irregular, impersonal and defective verbs from both conjugations in all moods, voices and tenses (AS: a knowledge of 3rd person imperatives is not required); compound verbs of regular formation using all the common prefixes, including associated consonant and vowel changes, and where the prefix retains its normal meaning; cardinal numbers 1–1000 and ordinal numbers 1st–10th; uses of prepositions"
+},
+"points": {
+"3.1.1": [
+{
+"k": "a",
+"t": "the definite and indefinite article",
+"i": []
+},
+{
+"k": "b",
+"t": "nouns of all standard and common irregular types",
+"i": []
+},
+{
+"k": "c",
+"t": "adjectives of all standard and common irregular types",
+"i": []
+},
+{
+"k": "d",
+"t": "adverbs",
+"i": []
+},
+{
+"k": "e",
+"t": "comparison of adjectives and adverbs (AS: those contained in the Defined Vocabulary List)",
+"i": []
+},
+{
+"k": "f",
+"t": "pronouns and pronominal adjectives and related forms",
+"i": []
+},
+{
+"k": "g",
+"t": "verbs of all standard types, common irregular, impersonal and defective verbs from both conjugations in all moods, voices and tenses (AS: a knowledge of 3rd person imperatives is not required)",
+"i": []
+},
+{
+"k": "h",
+"t": "compound verbs of regular formation using all the common prefixes, including associated consonant and vowel changes, and where the prefix retains its normal meaning",
+"i": []
+},
+{
+"k": "i",
+"t": "cardinal numbers 1–1000 and ordinal numbers 1st–10th",
+"i": []
+},
+{
+"k": "j",
+"t": "uses of prepositions",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 63,
+"marks": 124,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 23,
+"English into Greek sentence": 6,
+"Grammar question": 34
+}
+},
+{
+"slug": "standard-patterns-of-case-usage",
+"name": "Standard patterns of case usage",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1a",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation, including compound negatives; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative and with the definite article); uses of the participle (including genitive absolute); comparison (including the genitive of comparison); verbal nouns and adjectives; uses of ἄν"
+},
+"points": {
+"4.1.1": [
+{
+"k": "a",
+"t": "standard patterns of case usage",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 33,
+"marks": 77,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 5,
+"English into Greek sentence": 5,
+"Grammar question": 23
+}
+},
+{
+"slug": "uses-of-the-infinitive",
+"name": "Uses of the infinitive",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1e",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation, including compound negatives; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative and with the definite article); uses of the participle (including genitive absolute); comparison (including the genitive of comparison); verbal nouns and adjectives; uses of ἄν"
+},
+"points": {
+"4.1.1": [
+{
+"k": "e",
+"t": "uses of the infinitive (as subject, as complement, prolative and with the definite article)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 5,
+"marks": 12,
+"series": [
+"June 2018",
+"June 2019",
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H444/02"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Comprehension": 5
+}
+},
+{
+"slug": "participles-and-the-genitive-absolute",
+"name": "Participles and the genitive absolute",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1f",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation, including compound negatives; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative and with the definite article); uses of the participle (including genitive absolute); comparison (including the genitive of comparison); verbal nouns and adjectives; uses of ἄν"
+},
+"points": {
+"4.1.1": [
+{
+"k": "f",
+"t": "uses of the participle (including genitive absolute)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 32,
+"marks": 100,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 21,
+"English into Greek sentence": 7,
+"Grammar question": 4
+}
+},
+{
+"slug": "comparison",
+"name": "Comparison",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1g",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation, including compound negatives; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative and with the definite article); uses of the participle (including genitive absolute); comparison (including the genitive of comparison); verbal nouns and adjectives; uses of ἄν"
+},
+"points": {
+"4.1.1": [
+{
+"k": "g",
+"t": "comparison (including the genitive of comparison)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 5,
+"marks": 14,
+"series": [
+"June 2018",
+"June 2019",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 3,
+"English into Greek sentence": 1,
+"Grammar question": 1
+}
+},
+{
+"slug": "uses-of-an",
+"name": "Uses of ἄν",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.1.1i",
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Syntax of the sentence: standard patterns of case usage; negation, including compound negatives; direct statement, question (including deliberative) and command; prohibitions, exhortations and wishes; uses of the infinitive (as subject, as complement, prolative and with the definite article); uses of the participle (including genitive absolute); comparison (including the genitive of comparison); verbal nouns and adjectives; uses of ἄν"
+},
+"points": {
+"4.1.1": [
+{
+"k": "i",
+"t": "uses of ἄν",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 3,
+"marks": 12,
+"series": [
+"October 2020",
+"June 2025"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Greek sentence": 2,
+"Comprehension": 1
+}
+},
+{
+"slug": "indirect-statement-question-and-command",
+"name": "Indirect statement, question and command",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1a",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended reported speech), question, command and prohibition; description (relative clauses and participial constructions); purpose; result; conditional; causal; temporal; indefinite; subordinate clauses within indirect speech; fearing, prevention and precaution; concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "a",
+"t": "indirect statement (including extended reported speech), question, command and prohibition",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 25,
+"marks": 91,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/01",
+"H444/02",
+"H444/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Greek sentence": 10,
+"Comprehension": 12,
+"Grammar question": 2,
+"Set-text translation": 1
+}
+},
+{
+"slug": "relative-clauses",
+"name": "Relative clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1b",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended reported speech), question, command and prohibition; description (relative clauses and participial constructions); purpose; result; conditional; causal; temporal; indefinite; subordinate clauses within indirect speech; fearing, prevention and precaution; concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "b",
+"t": "description (relative clauses and participial constructions)",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 3,
+"marks": 9,
+"series": [
+"June 2018",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 1,
+"English into Greek sentence": 1,
+"Grammar question": 1
+}
+},
+{
+"slug": "purpose-clauses",
+"name": "Purpose clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1c",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended reported speech), question, command and prohibition; description (relative clauses and participial constructions); purpose; result; conditional; causal; temporal; indefinite; subordinate clauses within indirect speech; fearing, prevention and precaution; concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "c",
+"t": "purpose",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 6,
+"marks": 25,
+"series": [
+"June 2018",
+"October 2020",
+"June 2022",
+"June 2024"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Greek sentence": 4,
+"Comprehension": 2
+}
+},
+{
+"slug": "result-clauses",
+"name": "Result clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1d",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended reported speech), question, command and prohibition; description (relative clauses and participial constructions); purpose; result; conditional; causal; temporal; indefinite; subordinate clauses within indirect speech; fearing, prevention and precaution; concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "d",
+"t": "result",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 6,
+"marks": 26,
+"series": [
+"June 2018",
+"October 2020",
+"June 2022",
+"June 2023"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Greek sentence": 3,
+"Comprehension": 3
+}
+},
+{
+"slug": "conditional-clauses",
+"name": "Conditional clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1e",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended reported speech), question, command and prohibition; description (relative clauses and participial constructions); purpose; result; conditional; causal; temporal; indefinite; subordinate clauses within indirect speech; fearing, prevention and precaution; concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "e",
+"t": "conditional",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 11,
+"marks": 44,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"June 2022",
+"June 2023",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/01",
+"H444/02",
+"H444/03",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 4,
+"English into Greek sentence": 5,
+"Set-text translation": 2
+}
+},
+{
+"slug": "temporal-clauses",
+"name": "Temporal clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1g",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended reported speech), question, command and prohibition; description (relative clauses and participial constructions); purpose; result; conditional; causal; temporal; indefinite; subordinate clauses within indirect speech; fearing, prevention and precaution; concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "g",
+"t": "temporal",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 6,
+"marks": 25,
+"series": [
+"June 2018",
+"June 2019",
+"October 2020",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"English into Greek sentence": 4,
+"Comprehension": 2
+}
+},
+{
+"slug": "fearing-prevention-and-precaution-clauses",
+"name": "Fearing, prevention and precaution clauses",
+"group": "Grammar",
+"kind": "grammar",
+"code": "4.2.1j",
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "Subordinate clauses: indirect statement (including extended reported speech), question, command and prohibition; description (relative clauses and participial constructions); purpose; result; conditional; causal; temporal; indefinite; subordinate clauses within indirect speech; fearing, prevention and precaution; concessive; comparative"
+},
+"points": {
+"4.2.1": [
+{
+"k": "j",
+"t": "fearing, prevention and precaution",
+"i": []
+}
+]
+},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 5,
+"marks": 21,
+"series": [
+"June 2019",
+"June 2022",
+"June 2024"
+],
+"comps": [
+"H044/01",
+"H444/02"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Comprehension": 2,
+"English into Greek sentence": 3
+}
+},
+{
+"slug": "aristophanes-acharnians",
+"name": "Aristophanes Acharnians",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 12,
+"marks": 96,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H444/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Set-text translation": 2,
+"Short answer": 6,
+"Literary analysis (15 marks)": 2,
+"Essay": 2
+}
+},
+{
+"slug": "aristophanes-clouds",
+"name": "Aristophanes Clouds",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 10,
+"marks": 98,
+"series": [
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H444/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 4,
+"Set-text translation": 2,
+"Literary analysis (15 marks)": 2,
+"Essay": 2
+}
+},
+{
+"slug": "aristophanes-frogs",
+"name": "Aristophanes Frogs",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 5,
+"marks": 49,
+"series": [
+"June 2025"
+],
+"comps": [
+"H444/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Literary analysis (15 marks)": 1,
+"Set-text translation": 1,
+"Short answer": 2,
+"Essay": 1
+}
+},
+{
+"slug": "aristophanes-peace",
+"name": "Aristophanes Peace",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 15,
+"marks": 147,
+"series": [
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H444/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Literary analysis (15 marks)": 3,
+"Short answer": 6,
+"Set-text translation": 3,
+"Essay": 3
+}
+},
+{
+"slug": "euripides-hippolytus",
+"name": "Euripides Hippolytus",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 23,
+"marks": 155,
+"series": [
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/02",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 10,
+"Literary analysis (8 marks)": 4,
+"Set-text translation": 4,
+"Essay": 3,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "euripides-medea",
+"name": "Euripides Medea",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 38,
+"marks": 305,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H044/02",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Set-text translation": 8,
+"Literary analysis (8 marks)": 4,
+"Short answer": 15,
+"Essay": 5,
+"Literary analysis (15 marks)": 6
+}
+},
+{
+"slug": "herodotus-i",
+"name": "Herodotus I",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 29,
+"marks": 155,
+"series": [
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/02",
+"H444/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 16,
+"Set-text translation": 4,
+"Literary analysis (8 marks)": 2,
+"Literary analysis (6 marks)": 2,
+"Essay": 3,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "herodotus-vii",
+"name": "Herodotus VII",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 42,
+"marks": 305,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H044/02",
+"H444/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 19,
+"Literary analysis (8 marks)": 4,
+"Set-text translation": 8,
+"Essay": 5,
+"Literary analysis (15 marks)": 6
+}
+},
+{
+"slug": "homer-iliad-essays",
+"name": "Homer Iliad: essays on the whole text",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 120,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022",
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/02",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Essay": 8
+}
+},
+{
+"slug": "homer-iliad-ix",
+"name": "Homer Iliad IX",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 12,
+"marks": 87,
+"series": [
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H444/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Literary analysis (15 marks)": 3,
+"Set-text translation": 3,
+"Short answer": 6
+}
+},
+{
+"slug": "homer-iliad-xvi",
+"name": "Homer Iliad XVI",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 16,
+"marks": 86,
+"series": [
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/02",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Set-text translation": 3,
+"Literary analysis (8 marks)": 4,
+"Short answer": 8,
+"Literary analysis (15 marks)": 1
+}
+},
+{
+"slug": "homer-iliad-xviii",
+"name": "Homer Iliad XVIII",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 21,
+"marks": 138,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H044/02",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 9,
+"Literary analysis (8 marks)": 4,
+"Set-text translation": 5,
+"Literary analysis (15 marks)": 3
+}
+},
+{
+"slug": "homer-iliad-xxiv",
+"name": "Homer Iliad XXIV",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 4,
+"marks": 29,
+"series": [
+"June 2025"
+],
+"comps": [
+"H444/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 2,
+"Set-text translation": 1,
+"Literary analysis (15 marks)": 1
+}
+},
+{
+"slug": "homer-odyssey-essays",
+"name": "Homer Odyssey: essays on the whole text",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 7,
+"marks": 110,
+"series": [
+"June 2018",
+"June 2019",
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H044/02",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Essay": 7
+}
+},
+{
+"slug": "homer-odyssey-i",
+"name": "Homer Odyssey I",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 19,
+"marks": 112,
+"series": [
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H044/02",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 9,
+"Set-text translation": 4,
+"Literary analysis (8 marks)": 4,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "homer-odyssey-ix",
+"name": "Homer Odyssey IX",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 56,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H444/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 4,
+"Set-text translation": 2,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "homer-odyssey-vi",
+"name": "Homer Odyssey VI",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 8,
+"marks": 58,
+"series": [
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H444/04"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 4,
+"Set-text translation": 2,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "homer-odyssey-x",
+"name": "Homer Odyssey X",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 14,
+"marks": 84,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H044/02",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 7,
+"Literary analysis (8 marks)": 2,
+"Set-text translation": 3,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "plato-apology",
+"name": "Plato Apology",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 27,
+"marks": 190,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H044/02",
+"H444/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Set-text translation": 5,
+"Short answer": 13,
+"Literary analysis (8 marks)": 1,
+"Literary analysis (6 marks)": 1,
+"Essay": 3,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "plato-phaedo",
+"name": "Plato Phaedo",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 46,
+"marks": 305,
+"series": [
+"June 2019",
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H044/02",
+"H444/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 23,
+"Set-text translation": 8,
+"Literary analysis (8 marks)": 2,
+"Literary analysis (6 marks)": 2,
+"Essay": 5,
+"Literary analysis (15 marks)": 6
+}
+},
+{
+"slug": "plato-republic-i",
+"name": "Plato Republic I",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 28,
+"marks": 155,
+"series": [
+"June 2024",
+"June 2025"
+],
+"comps": [
+"H044/02",
+"H444/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 15,
+"Set-text translation": 4,
+"Literary analysis (8 marks)": 2,
+"Literary analysis (6 marks)": 2,
+"Essay": 3,
+"Literary analysis (15 marks)": 2
+}
+},
+{
+"slug": "plato-symposium",
+"name": "Plato Symposium",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 34,
+"marks": 230,
+"series": [
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H044/02",
+"H444/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 16,
+"Set-text translation": 6,
+"Literary analysis (8 marks)": 3,
+"Essay": 4,
+"Literary analysis (6 marks)": 1,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "plutarch-alcibiades",
+"name": "Plutarch Alcibiades",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 11,
+"marks": 95,
+"series": [
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H444/03"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 5,
+"Set-text translation": 2,
+"Literary analysis (15 marks)": 2,
+"Essay": 2
+}
+},
+{
+"slug": "plutarch-antony",
+"name": "Plutarch Antony",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 6,
+"marks": 49,
+"series": [
+"June 2025"
+],
+"comps": [
+"H444/03"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 3,
+"Set-text translation": 1,
+"Literary analysis (15 marks)": 1,
+"Essay": 1
+}
+},
+{
+"slug": "sophocles-ajax",
+"name": "Sophocles Ajax",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 31,
+"marks": 230,
+"series": [
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H044/02",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 13,
+"Literary analysis (8 marks)": 4,
+"Set-text translation": 6,
+"Essay": 4,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "sophocles-antigone",
+"name": "Sophocles Antigone",
+"group": "Verse set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 26,
+"marks": 190,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H044/02",
+"H444/04"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 12,
+"Set-text translation": 5,
+"Literary analysis (8 marks)": 2,
+"Essay": 3,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "thucydides-iv",
+"name": "Thucydides IV",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 26,
+"marks": 190,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H044/02",
+"H444/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 12,
+"Literary analysis (10 marks)": 1,
+"Set-text translation": 5,
+"Literary analysis (6 marks)": 1,
+"Essay": 3,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "thucydides-vi",
+"name": "Thucydides VI",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 34,
+"marks": 230,
+"series": [
+"June 2022",
+"June 2023",
+"June 2024"
+],
+"comps": [
+"H044/02",
+"H444/03"
+],
+"levels": [
+"A level",
+"AS"
+],
+"types": {
+"Short answer": 16,
+"Set-text translation": 6,
+"Literary analysis (8 marks)": 3,
+"Essay": 4,
+"Literary analysis (6 marks)": 1,
+"Literary analysis (15 marks)": 4
+}
+},
+{
+"slug": "xenophon-anabasis-iv",
+"name": "Xenophon Anabasis IV",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 16,
+"marks": 146,
+"series": [
+"October 2020",
+"November 2021",
+"June 2022"
+],
+"comps": [
+"H444/03"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 7,
+"Set-text translation": 3,
+"Literary analysis (15 marks)": 3,
+"Essay": 3
+}
+},
+{
+"slug": "xenophon-memorabilia-i",
+"name": "Xenophon Memorabilia I",
+"group": "Prose set texts",
+"kind": "text",
+"code": "",
+"statements": [],
+"statementText": {},
+"points": {},
+"aLevelOnly": false,
+"asOnly": false,
+"parts": 11,
+"marks": 94,
+"series": [
+"June 2018",
+"June 2019"
+],
+"comps": [
+"H444/03"
+],
+"levels": [
+"A level"
+],
+"types": {
+"Short answer": 5,
+"Set-text translation": 2,
+"Literary analysis (15 marks)": 2,
+"Essay": 2
+}
+}
+]

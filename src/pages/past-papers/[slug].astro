@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import { S, allPapers, byId, topicByslug, MATERIALS, short } from '../../lib/data';
+export function getStaticPaths() {
+  return allPapers.map((p) => ({ params: { slug: p.slug }, props: { paper: p } }));
+}
+const { paper } = Astro.props;
+const qs = paper.questions.map((id) => byId.get(id)).filter(Boolean);
+const level = paper.qual === 'AS' ? 'AS' : 'A-level';
+const comp = `${paper.spec}/${paper.comp}`;
+const title = `${paper.series} ${level} ${paper.paper} (${comp})`;
+const rubric = (S.rubrics || {})[comp] || '';
+const printed = qs.reduce((n, q) => n + q.marks, 0);
+---
+<Base title={`OCR ${S.subject} ${title}: questions, mark scheme and examiner's report by question`} description={`Every question in OCR ${S.subject} ${title}, with its topic, the passage, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Want a paper marked and gone through with you? Message us.">
+  <h1>{paper.series}: {level} {paper.paper}</h1>
+  <p class="muted">{comp} · {qs.length} question parts · {printed} marks printed · <a href={MATERIALS} rel="noopener">Paper, mark scheme and report on OCR's site</a>{!paper.hasReport ? ' · OCR did not publish an examiners\' report for this paper' : ''}</p>
+  {rubric && <p>{rubric}</p>}
+  <h2>Question by question</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Q</th><th>Topic</th><th>Marks</th><th>Type</th></tr></thead>
+    <tbody>{qs.map((q) => <tr>
+      <td><a href={`#${q.id}`}>{q.question}</a></td>
+      <td>{q.topics.slice(0, 3).map((t, i) => <>{i ? ', ' : ''}<a href={`/questions/${t}/`}>{short(topicByslug.get(t)?.name ?? t)}</a></>)}</td>
+      <td>{q.marks}</td><td>{q.format}</td>
+    </tr>)}</tbody>
+  </table></div>
+  <h2>The questions</h2>
+  {qs.map((q) => <QuestionCard q={q} showTopics={true} />)}
+</Base>

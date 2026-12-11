@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import { S, allTopics, allQuestions, SINCE, seriesOrder, lvl } from '../../lib/data';
+const lang = S.slug !== 'classical-civilisation';
+const textTopics = allTopics.filter((t) => t.kind === 'text');
+const groups = [...new Set(textTopics.map((t) => t.group))];
+// Classical Civilisation: questions that name a prescribed text or source
+const names = [...new Set(allQuestions.flatMap((q) => q.texts || []))];
+const rows = names.map((n) => { const qs = allQuestions.filter((q) => (q.texts || []).includes(n)); return { n, qs, comps: [...new Set(qs.map((q) => `${q.spec}/${q.comp}`))].sort(), last: qs.map((q) => q.series).sort((a, b) => seriesOrder(b) - seriesOrder(a))[0] }; }).sort((a, b) => b.qs.length - a.qs.length);
+---
+<Base title={`${S.full} ${S.textsLong.toLowerCase()}: every question set on each`} description={`${S.textsBlurb} OCR A-level and AS ${S.subject}, ${SINCE} onwards.`} context="set-texts">
+  <h1>{S.textsLong}</h1>
+  <p>{S.textsIntro}</p>
+  {lang ? groups.map((g) => <>
+    <h2 class="strand-head">{g}</h2>
+    <div class="table-wrap"><table><thead><tr><th>Text</th><th>Examined in</th><th>Papers</th><th>Questions</th></tr></thead>
+    <tbody>{textTopics.filter((t) => t.group === g).map((t) => <tr><td><a href={`/questions/${t.slug}/`}>{t.name}</a></td><td>{[...new Set(t.series.map((s) => s.split(' ')[1]))].join(', ')}</td><td>{t.comps.join(', ')}</td><td>{t.parts}</td></tr>)}</tbody></table></div>
+  </>) : <>
+    <div class="table-wrap"><table><thead><tr><th>Text or source</th><th>Papers</th><th>Questions naming it</th><th>Last set</th></tr></thead>
+    <tbody>{rows.map((r) => <tr><td><a href={`#${r.n.replace(/[^A-Za-z0-9]+/g, '-')}`}>{r.n}</a></td><td>{r.comps.join(', ')}</td><td>{r.qs.length}</td><td>{r.last}</td></tr>)}</tbody></table></div>
+    {rows.map((r) => <>
+      <h2 id={r.n.replace(/[^A-Za-z0-9]+/g, '-')}>{r.n} <span class="muted">({r.qs.length})</span></h2>
+      <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>Q</th><th>Marks</th><th>Question</th></tr></thead>
+      <tbody>{r.qs.sort((a, b) => seriesOrder(b.series) - seriesOrder(a.series)).map((q) => <tr><td>{q.series}</td><td>{lvl(q)} {q.spec}/{q.comp}</td><td>{q.question}</td><td>{q.marks}</td><td><a href={`/questions/${q.topics[0]}/#${q.id}`}>{q.title.slice(0, 200)}</a></td></tr>)}</tbody></table></div>
+    </>)}
+  </>}
+  <p class="muted">{S.textsRotate}</p>
+</Base>

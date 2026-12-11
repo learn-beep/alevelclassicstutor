@@ -1,0 +1,48 @@
+---
+import { cropsOn } from '../lib/site';
+import Icon from './Icon.astro';
+import { MATERIALS, lvl, topicByslug, short } from '../lib/data';
+const { q, showTopics = false, showStem = true } = Astro.props;
+const pillClass = q.difficulty ? `pill pill-${q.difficulty.toLowerCase()}` : '';
+const hasStem = showStem && cropsOn && q.stemCrops?.length > 0;
+---
+<article class="qcard" id={q.id} data-level={q.level} data-difficulty={q.difficulty || ''} data-year={String(q.year)} data-format={q.format || ''} data-comp={`${q.spec}/${q.comp}`}>
+  <div class="meta">
+    <strong>{q.series} · {lvl(q)} {q.paper} ({q.spec}/{q.comp}) · Q{q.question}</strong>
+    <span>{q.marks} mark{q.marks === 1 ? '' : 's'}</span>
+    {q.aoText && <span>{q.aoText.replace(/,/g, ', ').replace(/=/g, ' ')}</span>}
+    {q.format && <span>{q.format}</span>}
+    {q.texts?.length > 0 && <span>{q.texts.join(', ')}</span>}
+    {q.difficulty && <span class={pillClass}>{q.difficulty}</span>}
+    {showTopics && q.topics.map((t) => <a href={`/questions/${t}/`}>{short(topicByslug.get(t)?.name ?? t)}</a>)}
+  </div>
+  {hasStem && <details class="stem"><summary><Icon name="file" />{q.stemName || `Passage for question ${q.number}`}</summary>{q.stemCrops.map((c) => <img class="crop" data-src={c} alt={q.stemText || q.stemName} decoding="async" />)}</details>}
+  {cropsOn && q.crop
+    ? <img class="crop" src={q.crop} alt={q.text} loading="lazy" decoding="async" />
+    : <a class="crop-link" href={MATERIALS} rel="noopener">Open this paper on OCR's site</a>}
+  <div class="actions">
+    {q.msCrop && cropsOn && <button class="btn" type="button" data-reveal="ms" aria-expanded="false"><Icon name="check" />Mark scheme</button>}
+    {q.erText && <button class="btn" type="button" data-reveal="er" aria-expanded="false"><Icon name="comment" />Examiner's comment</button>}
+  </div>
+  {q.msCrop && cropsOn && <div class="reveal" data-panel="ms" hidden><h4>Mark scheme</h4><div class="ms-wrap"><img class="crop" data-src={q.msCrop} alt={`Mark scheme for ${q.series} ${q.paper} question ${q.question}`} decoding="async" /></div>{q.levelsCrop && <details class="stem"><summary><Icon name="file" />Marking grid for this question</summary><img class="crop" data-src={q.levelsCrop} alt="OCR marking grid" decoding="async" /></details>}</div>}
+  {q.erText && <div class="reveal" data-panel="er" hidden><h4>Examiner's comment</h4><p>{q.erText}</p></div>}
+</article>
+<script>
+  document.querySelectorAll('.qcard').forEach((card) => {
+    card.querySelectorAll('[data-reveal]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-reveal');
+        const panel = card.querySelector(`[data-panel="${key}"]`);
+        if (!panel) return;
+        panel.querySelectorAll(':scope > img[data-src], .ms-wrap img[data-src]').forEach((img) => { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); });
+        const open = panel.hasAttribute('hidden');
+        panel.toggleAttribute('hidden', !open);
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    });
+    card.querySelectorAll('details.stem').forEach((d) => d.addEventListener('toggle', () => {
+      if (!d.open) return;
+      d.querySelectorAll('img[data-src]').forEach((img) => { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); });
+    }, { once: true }));
+  });
+</script>

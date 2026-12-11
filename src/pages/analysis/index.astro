@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import Heatmap from '../../components/Heatmap.astro';
+import { S, allTopics, allQuestions, seriesOrder, short, LATEST_SERIES } from '../../lib/data';
+const al = allQuestions.filter((q) => q.level !== 'AS');
+const series = [...new Set(al.map((q) => q.series))].sort((a, b) => seriesOrder(a) - seriesOrder(b));
+const rowsOf = (pred) => allTopics.filter(pred).map((t) => [t.slug, short(t.name)]);
+const marks = (s, slug) => al.filter((q) => q.series === s && q.topics.includes(slug)).reduce((n, q) => n + q.marks, 0);
+const blocks = (S.analysisBlocks || []).map(([title, groups]) => [title, rowsOf((t) => groups.includes(t.group))]).filter(([, r]) => r.length);
+const sh = (s) => s.replace('June ', 'Jun ').replace('October ', 'Oct ').replace('November ', 'Nov ').replace(' 20', ' ');
+---
+<Base title={`What comes up in ${S.full}: marks by topic, ${series[0].split(' ')[1]}–${series[series.length - 1].split(' ')[1]}`} description={`Marks printed on each topic of OCR A-level ${S.subject} in every series, as a heat map.`} context="analysis">
+  <h1>What comes up, topic by topic</h1>
+  <p>Marks printed on each topic across the A-level papers in each series. Darker cells carry more marks; the right-hand column is the total. These are the marks printed, not the marks one student answers: {S.analysisNote}</p>
+  {blocks.map(([title, rows]) => <><h2>{title}</h2><Heatmap areas={rows} series={series} value={marks} title={`Marks by topic by series: ${title}`} short={sh} /></>)}
+  <p class="muted">{LATEST_SERIES} is the most recent series OCR has released to the public; the June 2026 papers will be added when they are. Use the map to see what has been asked, not to predict the next paper.</p>
+</Base>

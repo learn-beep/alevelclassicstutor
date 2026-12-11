@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import sections from '../data/sections.json';
+import Icon from '../components/Icon.astro';
+---
+<Base title="A-level Classical Civilisation, Latin and Greek: every OCR past-paper question by topic, with mark schemes" context="home" leadLine="Tell us the subject, the year group and the target grade and we will arrange a trial lesson.">
+  <h1>A-level Classics, one topic at a time</h1>
+  <p>Every OCR past-paper question for Classical Civilisation, Latin and Classical Greek, sorted by topic and set text, with the passage, the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
+  <div class="tiles">
+    {sections.map((s) => <a class="tile-card" href={`/${s.slug}/`}><Icon name="book" /><strong>{s.name}</strong><span>{s.codes}. {s.questions} question parts from {s.papers} papers, {s.firstSeries} to {s.latestSeries}. {s.blurb}</span></a>)}
+  </div>
+  {sections.map((s) => <>
+    <h2 class="strand-head">{s.name}</h2>
+    <ul class="topic-list">
+      <li><a href={`/${s.slug}/questions/`}><span>Questions by topic</span><span class="strand">{s.topics} topics</span></a></li>
+      <li><a href={`/${s.slug}/past-papers/`}><span>Past papers, question by question</span><span class="strand">{s.papers} papers</span></a></li>
+      <li><a href={`/${s.slug}/set-texts/`}><span>{s.textsLong}</span><span class="strand">every question on each</span></a></li>
+      <li><a href={`/${s.slug}/practice/`}><span>Practice with self-marking</span><span class="strand">real questions</span></a></li>
+    </ul>
+  </>)}
+  <p class="muted">All three are OCR specifications. The June 2026 papers will be added when OCR publishes them.</p>
+</Base>

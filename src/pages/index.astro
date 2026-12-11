@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import { S, allTopics, allQuestions, allPapers, groupInfo, GROUPS, FIRST_SERIES, LATEST_SERIES, SINCE, TYPES, short } from '../lib/data';
+import Icon from '../components/Icon.astro';
+const top = [...allTopics].sort((a, b) => b.parts - a.parts).slice(0, 12);
+const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, parts: t.parts }));
+const n = (g) => allTopics.filter((t) => t.group === g).length;
+---
+<Base title={`${S.full}: every past-paper question by topic, with mark schemes`} context="home" leadLine={S.lead}>
+  <h1>{S.full}, one topic at a time</h1>
+  <p>{allQuestions.length} questions from {allPapers.length} OCR {S.subject} papers, {FIRST_SERIES} to {LATEST_SERIES}, sorted by {S.sortedBy}, with the passage, the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
+  <p class="muted">{S.codesLine} The June 2026 papers will be added when OCR publishes them.</p>
+
+  <nav class="tool-strip" aria-label="Key tools">
+    <a href="/questions/"><Icon name="layers" />Topics</a>
+    <a href="/past-papers/"><Icon name="file" />Past papers</a>
+    <a href="/practice/"><Icon name="target" />Practice</a>
+    <a href="/set-texts/"><Icon name="pen" />{S.textsShort}</a>
+    <a href="/specification/"><Icon name="checklist" />Checklist</a>
+  </nav>
+
+  <label for="topic-search" class="muted">Find a topic</label>
+  <input id="topic-search" class="search" type="search" placeholder={S.searchHint} autocomplete="off" />
+
+  <h2 class="strand-head">Most-examined topics</h2>
+  <ul class="topic-list" id="topic-list">
+    {top.map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand"><span class={`badge badge-${groupInfo(t.group).badge}`}>{groupInfo(t.group).short}</span> {t.parts} questions</span></a></li>)}
+  </ul>
+  <p><a href="/questions/">All {allTopics.length} topics</a></p>
+
+  <h2 class="strand-head">{S.groupsHead}</h2>
+  <ul class="topic-list">
+    {GROUPS.map((g, i) => <li><a href={`/questions/#c${i + 1}`}><span>{g[0]}</span><span class="strand"><span class={`badge badge-${g[2]}`}>{g[1]}</span> {n(g[0])} topics</span></a></li>)}
+  </ul>
+  {S.groupsNote && <p class="muted">{S.groupsNote}</p>}
+
+  <h2>Everything in this section</h2>
+  <div class="tiles">
+    <a class="tile-card" href="/past-papers/"><Icon name="file" /><strong>Past papers</strong><span>Every {S.codes} paper since {SINCE} with a question-by-question table</span></a>
+    <a class="tile-card" href="/practice/"><Icon name="target" /><strong>Practice</strong><span>Real questions one at a time, self-marked against the mark scheme</span></a>
+    <a class="tile-card" href="/set-texts/"><Icon name="pen" /><strong>{S.textsLong}</strong><span>{S.textsBlurb}</span></a>
+    <a class="tile-card" href="/essays/"><Icon name="pen" /><strong>Every essay title</strong><span>All the essay questions set since {SINCE}, by topic</span></a>
+    <a class="tile-card" href="/specification/"><Icon name="checklist" /><strong>Spec checklist</strong><span>Every content line of the specification, tickable, linked to its questions</span></a>
+    <a class="tile-card" href="/analysis/"><Icon name="chart" /><strong>What comes up</strong><span>Marks on each part of the specification in every series</span></a>
+    <a class="tile-card" href="/today/"><Icon name="lightbulb" /><strong>Question of the day</strong><span>One real question a day with its mark scheme</span></a>
+    <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Tutoring</strong><span>Online one-to-one lessons for OCR {S.subject}</span></a>
+  </div>
+  <h2>By question type</h2>
+  <p>{TYPES.map((t, i) => <>{i ? ' · ' : ''}<a href={`/questions/type/${t.slug}/`}>{t.title}</a> ({t.n})</>)}</p>
+  <p class="muted">Other subjects on this site: {S.others.map((o, i) => <>{i ? ' · ' : ''}<a href={`${o.url}`} data-abs>{o.name}</a></>)}</p>
+
+  <script define:vars={{ topics }}>
+    const input = document.getElementById('topic-search');
+    const list = document.getElementById('topic-list');
+    const initial = list.innerHTML;
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      if (!q) { list.innerHTML = initial; return; }
+      const items = topics.filter((t) => t.name.toLowerCase().includes(q) || t.slug.includes(q.replace(/\s+/g, '-')));
+      list.innerHTML = items.length
+        ? items.map((t) => `<li><a href="/questions/${t.slug}/"><span>${t.name}</span><span class="strand">${t.parts} questions</span></a></li>`).join('')
+        : '<li class="muted">No topic matches that. <a href="/questions/">Browse all topics</a>.</li>';
+    });
+  </script>
+</Base>

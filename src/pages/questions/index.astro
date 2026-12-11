@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { S, allTopics, allQuestions, groupInfo, GROUPS, FIRST_SERIES, SINCE, TYPES } from '../../lib/data';
+---
+<Base title={`${S.full} questions by topic (every paper since ${SINCE})`} description={`Every OCR AS and A-level ${S.subject} question since ${SINCE} sorted into ${allTopics.length} topics, each with its passage, mark scheme and examiner comments.`} context="questions-index">
+  <h1>{S.subject} questions by topic</h1>
+  <p>Every OCR {S.subject} question since {FIRST_SERIES} ({S.codes}), {allQuestions.length} in all, sorted by {S.sortedBy}. Each topic page shows every question with its passage, mark scheme and the examiner's comment, and filters by level, year and question type.</p>
+  <p class="muted">Jump to: {GROUPS.map((g, i) => <>{i ? ' · ' : ''}<a href={`#c${i + 1}`}>{g[0]}</a></>)}</p>
+  {GROUPS.map((g, i) => (
+    <>
+      <h2 class="strand-head" id={`c${i + 1}`}>{g[0]}</h2>
+      <p class="muted">{g[4]}</p>
+      <ul class="topic-list">
+        {allTopics.filter((t) => t.group === g[0]).map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand"><span class={`badge badge-${groupInfo(t.group).badge}`}>{t.kind === 'text' ? t.series[t.series.length - 1]?.split(' ')[1] : t.aLevelOnly ? 'A level' : t.asOnly ? 'AS' : 'AS + A'}</span> {t.parts} question{t.parts === 1 ? '' : 's'}</span></a></li>)}
+      </ul>
+    </>
+  ))}
+  <h2>By question type</h2>
+  <p>{TYPES.map((t, i) => <>{i ? ' · ' : ''}<a href={`/questions/type/${t.slug}/`}>{t.title}</a> ({t.n})</>)}</p>
+</Base>

@@ -1,0 +1,80 @@
+{
+ "types": [
+  {
+   "title": "Unseen translation",
+   "slug": "unseen-translation",
+   "n": 23
+  },
+  {
+   "title": "Scansion",
+   "slug": "scansion",
+   "n": 8
+  },
+  {
+   "title": "Comprehension",
+   "slug": "comprehension",
+   "n": 174
+  },
+  {
+   "title": "Grammar question",
+   "slug": "grammar-question",
+   "n": 55
+  },
+  {
+   "title": "Translation from the comprehension passage",
+   "slug": "translation-from-the-comprehension-passage",
+   "n": 8
+  },
+  {
+   "title": "Prose composition",
+   "slug": "prose-composition",
+   "n": 8
+  },
+  {
+   "title": "English into Greek sentence",
+   "slug": "english-into-greek-sentence",
+   "n": 35
+  },
+  {
+   "title": "Set-text translation",
+   "slug": "set-text-translation",
+   "n": 108
+  },
+  {
+   "title": "Short answer",
+   "slug": "short-answer",
+   "n": 267
+  },
+  {
+   "title": "Literary analysis (6 marks)",
+   "slug": "literary-analysis-6-marks",
+   "n": 10
+  },
+  {
+   "title": "Literary analysis (8 marks)",
+   "slug": "literary-analysis-8-marks",
+   "n": 45
+  },
+  {
+   "title": "Literary analysis (10 marks)",
+   "slug": "literary-analysis-10-marks",
+   "n": 1
+  },
+  {
+   "title": "Literary analysis (15 marks)",
+   "slug": "literary-analysis-15-marks",
+   "n": 80
+  },
+  {
+   "title": "Essay",
+   "slug": "essay",
+   "n": 76
+  }
+ ],
+ "firstSeries": "June 2018",
+ "latestSeries": "June 2025",
+ "questions": 898,
+ "papers": 46,
+ "topics": 49,
+ "withReport": 505
+}

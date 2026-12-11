@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+import sections from '../data/sections.json';
+---
+<Base title="About this site" context="about" description="Who runs alevelclassicstutor.com and where the questions, mark schemes and ratings come from.">
+  <h1>About this site</h1>
+  <p>alevelclassicstutor.com is run by {site.company}, an A-level tutoring business with a small team of specialist tutors. The site gives OCR Classical Civilisation, Latin and Classical Greek students the past-paper material they use, sorted the way they revise, free and without sign-up, and introduces students who want more help to a tutor.</p>
+  <h2>Where the material comes from</h2>
+  <ul>
+    <li><strong>Questions, mark schemes and examiner comments</strong> are from OCR's own published papers: {sections.map((s, i) => <>{i ? '; ' : ''}{s.name} {s.firstSeries} to {s.latestSeries} ({s.papers} papers, {s.questions} question parts)</>)}. Papers from 2018 to 2020, which OCR no longer hosts on its public site, are OCR's original files taken from a past-paper archive.</li>
+    <li><strong>Difficulty ratings</strong> (easy, hard) are shown only where the examiners' report says how candidates found a question. Most questions have no rating. OCR's reports for these subjects do not print average marks, so treat the ratings as a guide.</li>
+    <li><strong>Topic tags</strong> were made by the site and have not yet been checked by a subject tutor; tell us if one looks wrong.</li>
+    <li><strong>Examiners' reports</strong>: OCR did not publish a report for every paper, so some questions have no examiner's comment.</li>
+  </ul>
+  <h2>Who runs it</h2>
+  <p>The site is built and maintained by the same small team that runs <a href="https://www.alevelbiologytutor.com" rel="noopener">alevelbiologytutor.com</a> and the other subject sites listed at the foot of the page. Questions, mark schemes and reports are © OCR and are shown free for study; if OCR asks, the crops will be replaced with links to its own files.</p>
+  <h2>Mistakes</h2>
+  <p>If you find one, tell us on the <a href="/report/">report a mistake</a> page; corrections usually go live the same week.</p>
+</Base>

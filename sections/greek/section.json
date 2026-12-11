@@ -1,0 +1,111 @@
+{
+ "slug": "greek",
+ "subject": "Classical Greek",
+ "short": "Greek",
+ "full": "OCR A-level Classical Greek",
+ "codes": "H444 and AS H044",
+ "codesLine": "OCR A Level H444 and AS Level H044: unseen translation, comprehension, prose composition, and the prose and verse set texts.",
+ "materials": "https://www.ocr.org.uk/qualifications/as-and-a-level/classical-greek-h044-h444-from-2016/assessment/",
+ "description": "Free OCR A-level Classical Greek past-paper questions by topic and set text, with passages, mark schemes, examiner comments, practice and an OCR Classical Greek tutor.",
+ "sortedBy": "skill, grammar point and set text",
+ "searchHint": "e.g. genitive absolute, Iliad, Plato, scansion",
+ "groupsHead": "Language, grammar and the set texts",
+ "groupsNote": "Grammar topics collect the questions that turn on one construction: the grammar questions on the comprehension passage, the English into Greek sentences and short comprehension questions.",
+ "groups": [
+  [
+   "Language",
+   "Language",
+   1,
+   "book",
+   "A level H444/01 Unseen Translation (1 hour 45, 100 marks) and H444/02 Prose Composition or Comprehension (1 hour 15, 50 marks). AS H044/01 Language (1 hour 30, 80 marks)."
+  ],
+  [
+   "Grammar",
+   "Grammar",
+   2,
+   "scales",
+   "Tested directly in the grammar questions of H444/02 and in the English into Greek sentences of AS H044/01, and needed throughout the unseen papers."
+  ],
+  [
+   "Prose set texts",
+   "Prose",
+   3,
+   "people",
+   "A level H444/03 (prose) and H444/04 (verse): 2 hours, 75 marks each. AS H044/02 Literature: 2 hours, 80 marks."
+  ],
+  [
+   "Verse set texts",
+   "Verse",
+   4,
+   "globe",
+   "A level H444/03 (prose) and H444/04 (verse): 2 hours, 75 marks each. AS H044/02 Literature: 2 hours, 80 marks."
+  ]
+ ],
+ "essayTypes": [
+  "Essay"
+ ],
+ "essayNote": "A-level essays are 20 marks (AO2 10, AO3 10) and draw on the whole prescribed text, including the parts read in English; AS essays are 10 marks.",
+ "textsShort": "Set texts",
+ "textsLong": "Set texts",
+ "textsBlurb": "Every Classical Greek set text examined since 2018, with the years it was set and every question on it.",
+ "textsIntro": "Every prescribed text OCR has examined in A-level and AS Classical Greek since 2018. Each text has its own page with the translation, comprehension, analysis and essay questions set on it, the printed passages, the mark schemes and the examiners' comments.",
+ "textsRotate": "OCR changes the prescribed texts every two years, so check the prescription for your exam year in the specification before you revise a text from here.",
+ "specIntro": "The assessed content of the OCR Classical Greek specifications (A Level H444 and AS Level H044): the language skills, the accidence and syntax lists and the literature skills. The set texts themselves are on the set texts page.",
+ "analysisBlocks": [
+  [
+   "Language and grammar",
+   [
+    "Language",
+    "Grammar"
+   ]
+  ],
+  [
+   "Prose set texts",
+   [
+    "Prose set texts"
+   ]
+  ],
+  [
+   "Verse set texts",
+   [
+    "Verse set texts"
+   ]
+  ]
+ ],
+ "analysisNote": "H444/02 offers prose composition or comprehension, and the literature papers offer a choice of texts and essays, so both alternatives are counted.",
+ "papersNote": "A level: 01 Unseen Translation, 02 Prose Composition or Comprehension, 03 Prose Literature, 04 Verse Literature. AS: 01 Language, 02 Literature.",
+ "rubrics": {
+  "H444/01": "Unseen Translation: 1 hour 45 minutes, 100 marks. Section A is an unseen prose passage to translate; Section B is an unseen verse passage to translate, with two lines to scan.",
+  "H444/02": "Prose Composition or Comprehension: 1 hour 15 minutes, 50 marks. Answer either Section A (comprehension, translation and grammar questions on an unseen prose passage) or Section B (a passage of English to translate into Greek). Both sections are shown here.",
+  "H444/03": "Prose Literature: 2 hours, 75 marks. Questions on the passages from the prescribed prose texts, then an essay. Candidates answer on the texts they have studied, so the paper prints more than 75 marks.",
+  "H444/04": "Verse Literature: 2 hours, 75 marks. Questions on the passages from the prescribed verse texts, then an essay. Candidates answer on the texts they have studied, so the paper prints more than 75 marks.",
+  "H044/01": "Language: 1 hour 30 minutes, 80 marks. Section A is an unseen passage to translate; in Section B answer either the comprehension questions or the five English into Greek sentences.",
+  "H044/02": "Literature: 2 hours, 80 marks. Questions on the prescribed prose and verse texts, each with a 10-mark essay. Candidates answer on the texts they have studied, so the paper prints more than 80 marks."
+ },
+ "typeIntros": {
+  "Unseen translation": "Whole unseen passages to translate into English, marked section by section on the proportion of sense.",
+  "Scansion": "Two lines of the unseen verse passage to scan.",
+  "Comprehension": "Short questions on an unseen passage, answered in English.",
+  "Grammar question": "Questions on the forms and constructions in the comprehension passage: genitive absolute, cases, subordinate clauses.",
+  "Prose composition": "A passage of English to translate into Greek, with marks for style.",
+  "English into Greek sentence": "The AS alternative to comprehension: five sentences to translate into Greek, five marks each.",
+  "Set-text translation": "A few lines of a prescribed text to translate, five marks.",
+  "Short answer": "Questions on what a printed passage of a set text says and how it works, usually a mark a point.",
+  "Literary analysis (15 marks)": "The A-level commentary question on a printed passage of a set text, marked by level for AO3.",
+  "Literary analysis (8 marks)": "The AS analysis question on a printed passage: points about content or style, each backed by the text.",
+  "Essay": "The extended response on a prescribed text as a whole."
+ },
+ "lead": "Dropping marks on the unseens, or commentary answers stuck in the middle levels? Book a trial lesson with an OCR Classical Greek tutor.",
+ "leadHead": "Work with an OCR A-level Classical Greek tutor",
+ "waTutor": "an OCR Classical Greek Tutor",
+ "others": [
+  {
+   "name": "Classical Civilisation",
+   "url": "/classical-civilisation/"
+  },
+  {
+   "name": "Latin",
+   "url": "/latin/"
+  }
+ ]
+}
