@@ -1,4 +1,5 @@
 ---
+import Analytics from '../components/Analytics.astro';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import BottomBar from '../components/BottomBar.astro';
@@ -44,5 +45,6 @@ const websiteLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: 
     <script>
       import '../scripts/ui.js';
     </script>
+    <Analytics />
   </body>
 </html>

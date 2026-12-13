@@ -11,7 +11,7 @@ const year = new Date().getFullYear();
     <div>Past-paper questions, mark schemes and examiner reports are © OCR and are shown free for study. <a href="/about/">About this site</a></div>
     <div>Part of <a href="https://www.aleveltutors.online/">aleveltutors.online</a>, online tutors for A-level subjects</div>
     <div>Free revision sites for other subjects: {sisters.map((f, i) => <>{i > 0 && ' · '}<a href={f.url}>{f.gcse ? f.name : `A-level ${f.name}`}</a></>)}</div>
-    <div><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a mistake</a></div>
+    <div><a href="/privacy/">Privacy</a> · <a href="/privacy/#cookies" data-cookie-settings>Cookie settings</a> · <a href="/terms/">Terms</a> · <a href="/report/">Report a mistake</a></div>
     <div>© {year} {site.company} · Company no. {site.companyNumber}, registered in England and Wales · <a href={`mailto:${site.email}`}>{site.email}</a></div>
   </div>
 </footer>
