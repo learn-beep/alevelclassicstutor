@@ -20,7 +20,7 @@ const S: any = section;
       <a href="/set-texts/"><Icon name="pen" />{S.textsShort}</a>
       <a href="/tutors/"><Icon name="users" />Tutor</a>
     </nav>}
-    {!S.root && <button class="search-toggle" type="button" id="search-toggle" aria-expanded="false" aria-controls="search-panel"><Icon name="target" />Search</button>}
+    {!S.root && <button class="search-toggle" type="button" id="search-toggle" aria-expanded="false" aria-controls="search-panel"><Icon name="search" /><span class="lbl">Search</span></button>}
   </div>
   {!S.root && <Search />}
 </header>

@@ -1,17 +1,16 @@
 ---
-import { GROUP_ICON } from '../lib/icons.js';
+import { GROUP_ICON, iconSvg } from '../lib/icons.js';
 import Base from '../layouts/Base.astro';
 import { S, allTopics, allQuestions, allPapers, groupInfo, GROUPS, FIRST_SERIES, LATEST_SERIES, SINCE, TYPES, short } from '../lib/data';
 import Icon from '../components/Icon.astro';
 const top = [...allTopics].sort((a, b) => b.parts - a.parts).slice(0, 12);
-const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, parts: t.parts }));
+const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, parts: t.parts, g: groupInfo(t.group).badge, k: GROUP_ICON[t.group] || 'book' }));
+const icons = Object.fromEntries([...new Set(topics.map((t) => t.k))].map((k) => [k, iconSvg(k)]));
 const n = (g) => allTopics.filter((t) => t.group === g).length;
 ---
 <Base title={`${S.full}: every past-paper question by topic, with mark schemes`} context="home" leadLine={S.lead}>
   <h1>{S.full}, one topic at a time</h1>
   <p>{allQuestions.length} questions from {allPapers.length} OCR {S.subject} papers, {FIRST_SERIES} to {LATEST_SERIES}, sorted by {S.sortedBy}, with the passage, the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
-  <p class="muted">{S.codesLine} The June 2026 papers will be added when OCR publishes them.</p>
-
   <nav class="tool-strip" aria-label="Key tools">
     <a href="/questions/"><Icon name="layers" />Topics</a>
     <a href="/past-papers/"><Icon name="file" />Past papers</a>
@@ -19,6 +18,7 @@ const n = (g) => allTopics.filter((t) => t.group === g).length;
     <a href="/set-texts/"><Icon name="pen" />{S.textsShort}</a>
     <a href="/specification/"><Icon name="checklist" />Checklist</a>
   </nav>
+  <p class="muted">{S.codesLine} The June 2026 papers will be added when OCR publishes them.</p>
 
   <label for="topic-search" class="muted h-ico"><Icon name="search" />Find a topic</label>
   <input id="topic-search" class="search" type="search" placeholder={S.searchHint} autocomplete="off" />
@@ -50,7 +50,7 @@ const n = (g) => allTopics.filter((t) => t.group === g).length;
   <p>{TYPES.map((t, i) => <>{i ? ' · ' : ''}<a href={`/questions/type/${t.slug}/`}>{t.title}</a> ({t.n})</>)}</p>
   <p class="muted">Other subjects on this site: {S.others.map((o, i) => <>{i ? ' · ' : ''}<a href={`${o.url}`} data-abs>{o.name}</a></>)}</p>
 
-  <script define:vars={{ topics }}>
+  <script define:vars={{ topics, icons }}>
     const input = document.getElementById('topic-search');
     const list = document.getElementById('topic-list');
     const initial = list.innerHTML;
@@ -59,7 +59,7 @@ const n = (g) => allTopics.filter((t) => t.group === g).length;
       if (!q) { list.innerHTML = initial; return; }
       const items = topics.filter((t) => t.name.toLowerCase().includes(q) || t.slug.includes(q.replace(/\s+/g, '-')));
       list.innerHTML = items.length
-        ? items.map((t) => `<li><a href="/questions/${t.slug}/"><span>${t.name}</span><span class="strand">${t.parts} questions</span></a></li>`).join('')
+        ? items.map((t) => `<li class="g-${t.g}"><a href="/questions/${t.slug}/"><span class="t-ico">${icons[t.k] || ''}${t.name}</span><span class="strand">${t.parts} questions</span></a></li>`).join('')
         : '<li class="muted">No topic matches that. <a href="/questions/">Browse all topics</a>.</li>';
     });
   </script>

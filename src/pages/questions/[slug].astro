@@ -33,11 +33,11 @@ const levelLine = topic.asOnly ? 'AS only' : topic.aLevelOnly ? 'A level only' :
   </div>
   <div class="score-note" id="myscore" hidden></div>
 
-  {!isText && topic.statements.length > 0 && <><h2 class="h-ico"><Icon name="checklist" />Specification content</h2>
+  {!isText && topic.statements.length > 0 && <details class="spec-fold"><summary><h2 class="h-ico"><Icon name="checklist" />Specification content <span class="muted">({topic.statements.length})</span></h2></summary>
   {topic.statements.map((id) => <>
     <p><strong>{id}</strong> {topic.statementText[id]}</p>
     {topic.points[id]?.length > 0 && <ul class="spec-list">{topic.points[id].map((p) => <li>{p.t}{p.i?.length > 0 && <ul>{p.i.map((x) => <li>{x}</li>)}</ul>}</li>)}</ul>}
-  </>)}</>}
+  </>)}</details>}
 
   {essays.length > 0 && <><h2 class="h-ico"><Icon name="pen" />Every essay title set on {isText ? 'this text' : 'this topic'}</h2>
   <div class="table-wrap"><table><thead><tr><th>Series</th><th>Level</th><th>Q</th><th>Marks</th><th>Title</th></tr></thead>

@@ -7,7 +7,7 @@ import Icon from '../components/Icon.astro';
 <Base title="A-level Classical Civilisation, Latin and Greek: every OCR past-paper question by topic, with mark schemes" context="home" leadLine="Tell us the subject, the year group and the target grade and we will arrange a trial lesson.">
   <h1>A-level Classics, one topic at a time</h1>
   <p>Every OCR past-paper question for Classical Civilisation, Latin and Classical Greek, sorted by topic and set text, with the passage, the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
-  <div class="tiles">
+  <div class="tiles stack">
     {sections.map((s, i) => <a class={`tile-card g-${i + 1}`} href={`/${s.slug}/`}><Icon name={SUBJ_ICON[s.slug] || 'book'} /><strong>{s.name}</strong><span>{s.codes}. {s.questions} question parts from {s.papers} papers, {s.firstSeries} to {s.latestSeries}. {s.blurb}</span></a>)}
   </div>
   {sections.map((s, i) => <>

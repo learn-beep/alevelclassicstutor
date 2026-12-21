@@ -373,3 +373,31 @@ h1[class*='g-'] .h1-ico { width: 2.1rem; height: 2.1rem; padding: .3rem; border-
 @media (prefers-color-scheme: dark) { :root:not([data-theme='light']) { --accent-hi: #8fa8ea; --soft: color-mix(in srgb, #8fa8ea 20%, transparent); } }
 :root[data-theme='dark'] { --accent-hi: #8fa8ea; --soft: color-mix(in srgb, #8fa8ea 20%, transparent); }
 .h-ico .ico, .t-ico .ico, .h1-ico, .tile-card .ico, .tool-strip a .ico, .bottom-bar a.tutor { color: var(--accent-hi); }
+
+/* Header: room for the whole menu on wide screens, and nothing cut off in between */
+.brand, .site-nav a { white-space: nowrap; }
+@media (min-width: 48rem) {
+  .site-header .wrap { max-width: 72rem; gap: .9rem; }
+  .site-nav { gap: 1rem; font-size: .95rem; margin-left: auto; }
+  .board-switch { margin-left: 0; }
+}
+@media (min-width: 48rem) and (max-width: 71.99rem) {
+  .site-nav { gap: .7rem; font-size: .88rem; }
+  .site-nav .ico, .search-toggle .lbl { display: none; }
+}
+/* The specification text on a topic page is folded so the questions come sooner */
+.spec-fold { margin: 2rem 0 1rem; }
+.spec-fold > summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: .75rem; background: var(--paper); border: 1px solid var(--rule); border-radius: .6rem; padding: .6rem .9rem; }
+.spec-fold > summary::-webkit-details-marker { display: none; }
+.spec-fold > summary h2 { margin: 0; font-size: 1.15rem; }
+.spec-fold > summary::after { content: 'Show'; font-size: .85rem; font-weight: 700; color: var(--ink-2); border: 1px solid var(--rule); border-radius: 999px; padding: .1rem .6rem; flex: none; }
+.spec-fold[open] > summary::after { content: 'Hide'; }
+.spec-fold > summary:hover { border-color: var(--accent); }
+.spec-fold[open] > summary { margin-bottom: .75rem; }
+/* Subject tiles: one per row on a phone, so the text is not squeezed into narrow columns */
+@media (max-width: 35.99rem) { .tiles.stack { grid-template-columns: 1fr; } }
+.topic-list .strand .badge { margin-right: .3rem; }
+/* Tablets keep the phone layout (bottom bar) until there is room for the menu; small phones shorten the site name instead of pushing Search off the edge */
+@media (min-width: 48rem) and (max-width: 55.99rem) { .site-nav { display: none; } .bottom-bar { display: grid; } body { padding-bottom: calc(3.75rem + env(safe-area-inset-bottom, 0px)); } .search-toggle .lbl { display: inline; } }
+@media (max-width: 30rem) { .brand { min-width: 0; overflow: hidden; flex: 0 1 auto; } .brand span { overflow: hidden; text-overflow: ellipsis; } .board-switch, .search-toggle { flex: none; } }
+@media (max-width: 24rem) { .topic-list li a { flex-wrap: wrap; row-gap: .2rem; } }
