@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { S, allPapers, MATERIALS, FIRST_SERIES, LATEST_SERIES, SINCE, seriesOrder } from '../../lib/data';
 const seriesList = [...new Set(allPapers.map((p) => p.series))].sort((a, b) => seriesOrder(b) - seriesOrder(a));
@@ -11,7 +12,7 @@ const cell = (series, spec, comp) => allPapers.find((p) => p.series === series &
   <p>Every series from {FIRST_SERIES} to {LATEST_SERIES}: {allPapers.length} papers. Each paper page lists every question with its topic and type, and shows the questions with their passages, mark schemes and examiner's comments. There were no summer exams in 2020 or 2021; the autumn series held instead are included.</p>
   <p><a class="btn" href={MATERIALS} rel="noopener">OCR's own papers, mark schemes and reports</a></p>
   {specs.map((spec) => <>
-    <h2>{spec.startsWith('H4') ? 'A level' : 'AS'} ({spec})</h2>
+    <h2 class="h-ico"><Icon name="file" />{spec.startsWith('H4') ? 'A level' : 'AS'} ({spec})</h2>
     <div class="table-wrap"><table>
       <thead><tr><th>Series</th>{comps(spec).map(([c]) => <th>{c}</th>)}</tr></thead>
       <tbody>{seriesList.filter((s) => allPapers.some((p) => p.series === s && p.spec === spec)).map((s) => <tr><td>{s}</td>{comps(spec).map(([c]) => { const p = cell(s, spec, c); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{c}</a> : '—'}</td>; })}</tr>)}</tbody>

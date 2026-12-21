@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import Hint from '../../components/Hint.astro';
 import spec from '../../data/spec.json';
@@ -15,7 +16,7 @@ const gram = (id, k) => allTopics.find((t) => t.kind === 'grammar' && t.code ===
   <p class="muted"><span id="done">0</span> of {total} ticked · <button class="chip" type="button" id="clear">Clear my ticks</button></p>
   {areas.map((a) => (
     <>
-      <h2 class="strand-head">{a}</h2>
+      <h2 class="strand-head h-ico"><Icon name="checklist" />{a}</h2>
       {sections.filter((s) => s.area === a).map((s) => (
         <section>
           <h3>{s.code} {s.title}{s.aLevelOnly && <span class="pill pill-medium" style="margin-left:.4rem">A level only</span>}</h3>

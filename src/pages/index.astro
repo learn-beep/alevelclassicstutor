@@ -1,4 +1,5 @@
 ---
+import { GROUP_ICON } from '../lib/icons.js';
 import Base from '../layouts/Base.astro';
 import { S, allTopics, allQuestions, allPapers, groupInfo, GROUPS, FIRST_SERIES, LATEST_SERIES, SINCE, TYPES, short } from '../lib/data';
 import Icon from '../components/Icon.astro';
@@ -19,22 +20,22 @@ const n = (g) => allTopics.filter((t) => t.group === g).length;
     <a href="/specification/"><Icon name="checklist" />Checklist</a>
   </nav>
 
-  <label for="topic-search" class="muted">Find a topic</label>
+  <label for="topic-search" class="muted h-ico"><Icon name="search" />Find a topic</label>
   <input id="topic-search" class="search" type="search" placeholder={S.searchHint} autocomplete="off" />
 
-  <h2 class="strand-head">Most-examined topics</h2>
+  <h2 class="strand-head h-ico"><Icon name="star" />Most-examined topics</h2>
   <ul class="topic-list" id="topic-list">
-    {top.map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand"><span class={`badge badge-${groupInfo(t.group).badge}`}>{groupInfo(t.group).short}</span> {t.parts} questions</span></a></li>)}
+    {top.map((t) => <li><a href={`/questions/${t.slug}/`}><span class="t-ico"><Icon name={GROUP_ICON[t.group] || 'book'} />{t.name}</span><span class="strand"><span class={`badge badge-${groupInfo(t.group).badge}`}>{groupInfo(t.group).short}</span> {t.parts} questions</span></a></li>)}
   </ul>
   <p><a href="/questions/">All {allTopics.length} topics</a></p>
 
-  <h2 class="strand-head">{S.groupsHead}</h2>
+  <h2 class="strand-head h-ico"><Icon name="book" />{S.groupsHead}</h2>
   <ul class="topic-list">
-    {GROUPS.map((g, i) => <li><a href={`/questions/#c${i + 1}`}><span>{g[0]}</span><span class="strand"><span class={`badge badge-${g[2]}`}>{g[1]}</span> {n(g[0])} topics</span></a></li>)}
+    {GROUPS.map((g, i) => <li><a href={`/questions/#c${i + 1}`}><span class="t-ico"><Icon name={GROUP_ICON[g[0]] || 'book'} />{g[0]}</span><span class="strand"><span class={`badge badge-${g[2]}`}>{g[1]}</span> {n(g[0])} topics</span></a></li>)}
   </ul>
   {S.groupsNote && <p class="muted">{S.groupsNote}</p>}
 
-  <h2>Everything in this section</h2>
+  <h2 class="h-ico"><Icon name="layers" />Everything in this section</h2>
   <div class="tiles">
     <a class="tile-card" href="/past-papers/"><Icon name="file" /><strong>Past papers</strong><span>Every {S.codes} paper since {SINCE} with a question-by-question table</span></a>
     <a class="tile-card" href="/practice/"><Icon name="target" /><strong>Practice</strong><span>Real questions one at a time, self-marked against the mark scheme</span></a>
@@ -45,7 +46,7 @@ const n = (g) => allTopics.filter((t) => t.group === g).length;
     <a class="tile-card" href="/today/"><Icon name="lightbulb" /><strong>Question of the day</strong><span>One real question a day with its mark scheme</span></a>
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Tutoring</strong><span>Online one-to-one lessons for OCR {S.subject}</span></a>
   </div>
-  <h2>By question type</h2>
+  <h2 class="h-ico"><Icon name="pen" />By question type</h2>
   <p>{TYPES.map((t, i) => <>{i ? ' · ' : ''}<a href={`/questions/type/${t.slug}/`}>{t.title}</a> ({t.n})</>)}</p>
   <p class="muted">Other subjects on this site: {S.others.map((o, i) => <>{i ? ' · ' : ''}<a href={`${o.url}`} data-abs>{o.name}</a></>)}</p>
 

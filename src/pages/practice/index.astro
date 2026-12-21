@@ -10,14 +10,14 @@ const groups = GROUPS.map((g) => [g[0], g[0]]);
   <p>Real OCR {S.subject} questions, one at a time. Answer it, open the mark scheme and tap the mark your answer earns. Scores by topic are saved in this browser only and show on each topic page.</p>
   <Hint id="scores" text="Scores are saved in this browser only, no account needed. Clear them any time from the round summary." />
   <div class="panel" id="setup">
-    <h3>Topics</h3>
+    <h3 class="h-ico"><Icon name="book" />Topics</h3>
     <div class="chips">{groups.map(([h, key]) => <button class="chip" type="button" data-all={key}>All {h}</button>)}<button class="chip" type="button" data-all="">Clear</button></div>
     {groups.map(([h, key]) => <div class="chips" data-strand={key}><span class="muted" style="align-self:center">{h}:</span>{allTopics.filter((t) => t.group === key).map((t) => <button class="chip" type="button" data-topic={t.slug} aria-pressed="false">{short(t.name)} <span class="muted">({t.parts})</span></button>)}</div>)}
-    <h3>Question type</h3>
+    <h3 class="h-ico"><Icon name="pen" />Question type</h3>
     <div class="chips" data-group="fmt"><button class="chip" type="button" data-v="" aria-pressed="true">Any</button>{TYPES.map((t) => <button class="chip" type="button" data-v={t.title}>{t.title}</button>)}</div>
-    <h3>Level</h3>
+    <h3 class="h-ico"><Icon name="layers" />Level</h3>
     <div class="chips" data-group="level"><button class="chip" type="button" data-v="" aria-pressed="true">Both</button><button class="chip" type="button" data-v="AS">AS only</button><button class="chip" type="button" data-v="A level">A level only</button></div>
-    <h3>How many</h3>
+    <h3 class="h-ico"><Icon name="hash" />How many</h3>
     <div class="chips" data-group="n"><button class="chip" type="button" data-v="3">3</button><button class="chip" type="button" data-v="5" aria-pressed="true">5</button><button class="chip" type="button" data-v="10">10</button></div>
     <div><button class="btn btn-accent" type="button" id="start">Start</button> <span class="muted" id="count"></span></div>
   </div>
@@ -26,7 +26,7 @@ const groups = GROUPS.map((g) => [g[0], g[0]]);
     <div id="card"></div>
   </div>
   <div id="done" hidden>
-    <h2>Your round</h2>
+    <h2 class="h-ico"><Icon name="target" />Your round</h2>
     <div class="summary" id="summary"></div>
     <div class="btn-row"><button class="btn btn-accent" type="button" id="again">Another round</button><a class="btn" href="/specification/">See the checklist</a><button class="btn" type="button" id="clear">Clear all my scores</button></div>
   </div>

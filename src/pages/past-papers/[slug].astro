@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import { S, allPapers, byId, topicByslug, MATERIALS, short } from '../../lib/data';
@@ -17,7 +18,7 @@ const printed = qs.reduce((n, q) => n + q.marks, 0);
   <h1>{paper.series}: {level} {paper.paper}</h1>
   <p class="muted">{comp} · {qs.length} question parts · {printed} marks printed · <a href={MATERIALS} rel="noopener">Paper, mark scheme and report on OCR's site</a>{!paper.hasReport ? ' · OCR did not publish an examiners\' report for this paper' : ''}</p>
   {rubric && <p>{rubric}</p>}
-  <h2>Question by question</h2>
+  <h2 class="h-ico"><Icon name="checklist" />Question by question</h2>
   <div class="table-wrap"><table>
     <thead><tr><th>Q</th><th>Topic</th><th>Marks</th><th>Type</th></tr></thead>
     <tbody>{qs.map((q) => <tr>
@@ -26,6 +27,6 @@ const printed = qs.reduce((n, q) => n + q.marks, 0);
       <td>{q.marks}</td><td>{q.format}</td>
     </tr>)}</tbody>
   </table></div>
-  <h2>The questions</h2>
+  <h2 class="h-ico"><Icon name="pen" />The questions</h2>
   {qs.map((q) => <QuestionCard q={q} showTopics={true} />)}
 </Base>

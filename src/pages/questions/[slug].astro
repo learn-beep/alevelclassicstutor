@@ -1,4 +1,5 @@
 ---
+import { GROUP_ICON } from '../../lib/icons.js';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import Motif from '../../components/Motif.astro';
@@ -20,7 +21,7 @@ const isText = topic.kind === 'text';
 const levelLine = topic.asOnly ? 'AS only' : topic.aLevelOnly ? 'A level only' : nAS && nAS < qs.length ? 'AS and A level' : nAS ? 'AS' : 'A level';
 ---
 <Base title={`${topic.name}: ${S.full} past-paper questions`} description={`Every OCR A-level and AS ${S.subject} question on ${name} since ${SINCE} (${qs.length} question${qs.length === 1 ? '' : 's'}), with the passages, mark schemes and examiner comments.`} context={`topic:${topic.slug}`}>
-  <div class="topic-head"><h1>{topic.name} <span class={`badge badge-${gi.badge}`}>{gi.short}</span></h1><Motif kind={gi.motif} /></div>
+  <div class="topic-head"><h1><Icon name={GROUP_ICON[topic.group] || 'book'} class="ico h1-ico" />{topic.name} <span class={`badge badge-${gi.badge}`}>{gi.short}</span></h1><Motif kind={gi.motif} /></div>
   <div class="where">
     <dl>
       <dt>Where it is examined</dt><dd>{isText ? `${topic.comps.join(', ')}. ${gi.where}` : gi.where}</dd>
@@ -32,17 +33,17 @@ const levelLine = topic.asOnly ? 'AS only' : topic.aLevelOnly ? 'A level only' :
   </div>
   <div class="score-note" id="myscore" hidden></div>
 
-  {!isText && topic.statements.length > 0 && <><h2>Specification content</h2>
+  {!isText && topic.statements.length > 0 && <><h2 class="h-ico"><Icon name="checklist" />Specification content</h2>
   {topic.statements.map((id) => <>
     <p><strong>{id}</strong> {topic.statementText[id]}</p>
     {topic.points[id]?.length > 0 && <ul class="spec-list">{topic.points[id].map((p) => <li>{p.t}{p.i?.length > 0 && <ul>{p.i.map((x) => <li>{x}</li>)}</ul>}</li>)}</ul>}
   </>)}</>}
 
-  {essays.length > 0 && <><h2>Every essay title set on {isText ? 'this text' : 'this topic'}</h2>
+  {essays.length > 0 && <><h2 class="h-ico"><Icon name="pen" />Every essay title set on {isText ? 'this text' : 'this topic'}</h2>
   <div class="table-wrap"><table><thead><tr><th>Series</th><th>Level</th><th>Q</th><th>Marks</th><th>Title</th></tr></thead>
   <tbody>{essays.map((q) => <tr><td>{q.series}</td><td>{lvl(q)}</td><td><a href={`#${q.id}`}>{q.question}</a></td><td>{q.marks}</td><td>{q.title}</td></tr>)}</tbody></table></div></>}
 
-  <h2>Past-paper questions</h2>
+  <h2 class="h-ico"><Icon name="file" />Past-paper questions</h2>
   {qs.length === 0 ? <p>OCR has not yet set a question that is mainly on this topic in the papers published since {SINCE}. It is still on the specification, and its content is drawn on in other questions: see the other <a href="/questions/">{topic.group} topics</a>.</p> : <>
   <p><a class="btn" href={`/questions/${topic.slug}/print/`}><Icon name="printer" />Print this topic as a pack</a></p>
   <div class="filterbar"><div class="chips" role="group" aria-label="Filter">
