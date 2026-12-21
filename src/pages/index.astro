@@ -25,13 +25,13 @@ const n = (g) => allTopics.filter((t) => t.group === g).length;
 
   <h2 class="strand-head h-ico"><Icon name="star" />Most-examined topics</h2>
   <ul class="topic-list" id="topic-list">
-    {top.map((t) => <li><a href={`/questions/${t.slug}/`}><span class="t-ico"><Icon name={GROUP_ICON[t.group] || 'book'} />{t.name}</span><span class="strand"><span class={`badge badge-${groupInfo(t.group).badge}`}>{groupInfo(t.group).short}</span> {t.parts} questions</span></a></li>)}
+    {top.map((t) => <li class={`g-${groupInfo(t.group).badge}`}><a href={`/questions/${t.slug}/`}><span class="t-ico"><Icon name={GROUP_ICON[t.group] || 'book'} />{t.name}</span><span class="strand"><span class={`badge badge-${groupInfo(t.group).badge}`}>{groupInfo(t.group).short}</span> {t.parts} questions</span></a></li>)}
   </ul>
   <p><a href="/questions/">All {allTopics.length} topics</a></p>
 
   <h2 class="strand-head h-ico"><Icon name="book" />{S.groupsHead}</h2>
   <ul class="topic-list">
-    {GROUPS.map((g, i) => <li><a href={`/questions/#c${i + 1}`}><span class="t-ico"><Icon name={GROUP_ICON[g[0]] || 'book'} />{g[0]}</span><span class="strand"><span class={`badge badge-${g[2]}`}>{g[1]}</span> {n(g[0])} topics</span></a></li>)}
+    {GROUPS.map((g, i) => <li class={`g-${g[2]}`}><a href={`/questions/#c${i + 1}`}><span class="t-ico"><Icon name={GROUP_ICON[g[0]] || 'book'} />{g[0]}</span><span class="strand"><span class={`badge badge-${g[2]}`}>{g[1]}</span> {n(g[0])} topics</span></a></li>)}
   </ul>
   {S.groupsNote && <p class="muted">{S.groupsNote}</p>}
 

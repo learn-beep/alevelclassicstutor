@@ -21,7 +21,7 @@ const isText = topic.kind === 'text';
 const levelLine = topic.asOnly ? 'AS only' : topic.aLevelOnly ? 'A level only' : nAS && nAS < qs.length ? 'AS and A level' : nAS ? 'AS' : 'A level';
 ---
 <Base title={`${topic.name}: ${S.full} past-paper questions`} description={`Every OCR A-level and AS ${S.subject} question on ${name} since ${SINCE} (${qs.length} question${qs.length === 1 ? '' : 's'}), with the passages, mark schemes and examiner comments.`} context={`topic:${topic.slug}`}>
-  <div class="topic-head"><h1><Icon name={GROUP_ICON[topic.group] || 'book'} class="ico h1-ico" />{topic.name} <span class={`badge badge-${gi.badge}`}>{gi.short}</span></h1><Motif kind={gi.motif} /></div>
+  <div class="topic-head"><h1 class={`g-${gi.badge}`}><Icon name={GROUP_ICON[topic.group] || 'book'} class="ico h1-ico" />{topic.name} <span class={`badge badge-${gi.badge}`}>{gi.short}</span></h1><Motif kind={gi.motif} /></div>
   <div class="where">
     <dl>
       <dt>Where it is examined</dt><dd>{isText ? `${topic.comps.join(', ')}. ${gi.where}` : gi.where}</dd>

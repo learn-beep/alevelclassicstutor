@@ -348,3 +348,28 @@ label.h-ico .ico { width: 1rem; height: 1rem; }
 .t-ico .ico { width: 1.1rem; height: 1.1rem; color: var(--accent); flex: none; }
 .h1-ico { width: 1.6rem; height: 1.6rem; color: var(--accent); vertical-align: -.15em; margin-right: .4rem; }
 @media print { .h-ico .ico, .t-ico .ico, .h1-ico { display: none; } }
+
+/* Colour: each theme or section keeps one colour everywhere (its badge colour), and icons sit on a soft tint */
+:root { --g1: #2b5fb3; --g2: #1f7a4d; --g3: #7b3fb3; --g4: #a86b00; --soft: color-mix(in srgb, var(--accent) 12%, transparent); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) { --g1: #86aef0; --g2: #6fd19a; --g3: #bd9bee; --g4: #f0bb55; --soft: color-mix(in srgb, var(--accent) 26%, transparent); } }
+:root[data-theme='dark'] { --g1: #86aef0; --g2: #6fd19a; --g3: #bd9bee; --g4: #f0bb55; --soft: color-mix(in srgb, var(--accent) 26%, transparent); }
+.g-1 { --g: var(--g1); } .g-2 { --g: var(--g2); } .g-3 { --g: var(--g3); } .g-4 { --g: var(--g4); }
+[class*='g-'] { --g-soft: color-mix(in srgb, var(--g) 14%, transparent); }
+h2.h-ico .ico { width: 1.9rem; height: 1.9rem; padding: .32rem; border-radius: .5rem; background: var(--soft); }
+h2.h-ico[class*='g-'] { border-bottom: 2px solid color-mix(in srgb, var(--g) 40%, transparent); padding-bottom: .4rem; }
+h2.h-ico[class*='g-'] .ico, .tile-card[class*='g-'] .ico { color: var(--g); background: var(--g-soft); }
+.tile-card .ico { width: 2.4rem; height: 2.4rem; padding: .45rem; border-radius: .6rem; background: var(--soft); }
+.tile-card[class*='g-'] { border-top: 3px solid var(--g); }
+.tile-card[class*='g-']:hover { border-color: var(--g); }
+.topic-list[class*='g-'] li a, .topic-list li[class*='g-'] a { border-left: 4px solid var(--g); }
+.topic-list[class*='g-'] li a:hover, .topic-list li[class*='g-'] a:hover { border-color: var(--g); }
+[class*='g-'] .t-ico .ico, .tool-strip a[class*='g-'] .ico { color: var(--g); }
+.tool-strip a[class*='g-']:hover { border-color: var(--g); }
+h1[class*='g-'] .h1-ico { width: 2.1rem; height: 2.1rem; padding: .3rem; border-radius: .55rem; color: var(--g); background: var(--g-soft); vertical-align: -.3em; }
+.lead-block { background: color-mix(in srgb, var(--accent) 6%, var(--paper)); }
+@media print { h2.h-ico[class*='g-'] { border-bottom: 0; } }
+/* In dark mode the accent is too dark to read as an icon colour, so icons use a lighter version of it */
+:root { --accent-hi: var(--accent); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) { --accent-hi: #8fa8ea; --soft: color-mix(in srgb, #8fa8ea 20%, transparent); } }
+:root[data-theme='dark'] { --accent-hi: #8fa8ea; --soft: color-mix(in srgb, #8fa8ea 20%, transparent); }
+.h-ico .ico, .t-ico .ico, .h1-ico, .tile-card .ico, .tool-strip a .ico, .bottom-bar a.tutor { color: var(--accent-hi); }
