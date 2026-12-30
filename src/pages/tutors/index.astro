@@ -1,12 +1,14 @@
 ---
 import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
+import TutorLd from '../../components/TutorLd.astro';
 import tutors from '../../data/tutors.json';
 const tutor = tutors[0];
 const title = 'A-level Classical Civilisation, Latin and Greek tutors: online one-to-one lessons';
 const desc = 'Online one-to-one tutoring for OCR A-level and AS Classical Civilisation, Latin and Classical Greek. Paid trial lesson, no packages, lesson by lesson.';
 ---
 <Base title={title} description={desc} context="tutors" leadLine="Tell us the subject, the year group, the target grade and your availability, and we will arrange a trial lesson.">
+  <TutorLd />
   {tutor ? <>
     <div class="tutor-head">
       {tutor.photo && <img class="tutor-photo" src={tutor.photo} alt={tutor.name} width="160" height="160" />}

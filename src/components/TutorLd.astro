@@ -1,0 +1,37 @@
+---
+// Structured data for the tutor page (added 30 Dec 2026). Built only from what the page already shows:
+// tutor names, their headline, photo and fee from tutors.json, and the company from site.json.
+// No review or rating markup. If the page gains a "questions parents ask" section, add FAQPage here.
+import site from '../data/site.json';
+import tutors from '../data/tutors.json';
+const url = site.domain + '/tutors/';
+const subject = site.name.replace(/\s*Tutor$/i, '');
+const org = { '@type': 'Organization', name: site.company || site.name, url: 'https://www.aleveltutors.online/' };
+const list = (tutors as any[]) || [];
+const people = list.map((t) => ({
+  '@type': 'Person',
+  '@id': `${url}#${t.slug}`,
+  name: t.name,
+  jobTitle: `${subject} tutor`,
+  ...(t.title ? { description: t.title } : {}),
+  ...(t.photo ? { image: site.domain + t.photo } : {}),
+  worksFor: org,
+}));
+const offers = list
+  .map((t) => ({ t, m: /£\s*(\d+(?:\.\d+)?)/.exec(t.fee || '') }))
+  .filter((x) => x.m)
+  .map((x) => ({ '@type': 'Offer', price: x.m[1], priceCurrency: 'GBP', description: `${x.t.fee}, one-to-one online lesson with ${x.t.name}`, url }));
+const service = {
+  '@type': 'Service',
+  '@id': `${url}#service`,
+  name: `Online one-to-one ${subject} tutoring`,
+  serviceType: 'Private tutoring',
+  url,
+  provider: org,
+  areaServed: { '@type': 'Country', name: 'United Kingdom' },
+  availableChannel: { '@type': 'ServiceChannel', serviceUrl: url, availableLanguage: 'en-GB' },
+  ...(offers.length ? { offers } : {}),
+};
+const ld = { '@context': 'https://schema.org', '@graph': [service, ...people] };
+---
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />

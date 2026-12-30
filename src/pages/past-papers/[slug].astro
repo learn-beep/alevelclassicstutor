@@ -14,7 +14,7 @@ const title = `${paper.series} ${level} ${paper.paper} (${comp})`;
 const rubric = (S.rubrics || {})[comp] || '';
 const printed = qs.reduce((n, q) => n + q.marks, 0);
 ---
-<Base title={`OCR ${S.subject} ${title}: questions, mark scheme and examiner's report by question`} description={`Every question in OCR ${S.subject} ${title}, with its topic, the passage, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Want a paper marked and gone through with you? Message us.">
+<Base title={`OCR ${S.subject} ${title}: questions, mark scheme and examiner's report`} description={`Every question in OCR ${S.subject} ${title}, with its topic, the passage, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Want a paper marked and gone through with you? Message us.">
   <h1>{paper.series}: {level} {paper.paper}</h1>
   <p class="muted">{comp} · {qs.length} question parts · {printed} marks printed · <a href={MATERIALS} rel="noopener">Paper, mark scheme and report on OCR's site</a>{!paper.hasReport ? ' · OCR did not publish an examiners\' report for this paper' : ''}</p>
   {rubric && <p>{rubric}</p>}
